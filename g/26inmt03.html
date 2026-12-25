@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Grades">
+  <meta name="robots" content="noindex, nofollow">
+  <title>26INMT03 Student Grades</title>
+  <style>
+    :root {
+      --ink: #1c2430;
+      --muted: #5c6b7a;
+      --line: #d7dee6;
+      --paper: #f4f7fa;
+      --card: #ffffff;
+      --accent: #1f4e79;
+      --accent-2: #2f6f4e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    header, main { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+    header { padding-top: 28px; padding-bottom: 8px; }
+    h1 { margin: 0 0 6px; font-size: 1.55rem; color: var(--accent); }
+    .sub { margin: 0; color: var(--muted); }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin: 18px 0 12px;
+    }
+    .toolbar input[type="search"] {
+      flex: 1 1 220px;
+      min-width: 180px;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    button {
+      border: 0;
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 0.92rem;
+      cursor: pointer;
+      background: var(--accent);
+      color: white;
+    }
+    button.secondary { background: #4d5d6d; }
+    button.excel { background: var(--accent-2); }
+    button.pdf { background: #8c2f2f; }
+    .stats {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+    }
+    .stats strong { color: var(--ink); }
+    .table-wrap {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: auto;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { background: #eaf1f7; font-size: 0.82rem; letter-spacing: 0.02em; text-transform: uppercase; color: #345; position: sticky; top: 0; }
+    tr:last-child td { border-bottom: 0; }
+    td.num, th.num { width: 36px; color: var(--muted); }
+    td.id { font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 0.86rem; }
+    td.name { font-weight: 600; min-width: 9rem; }
+    td.inst { color: #334; font-size: 0.92rem; }
+    th.grade, td.grade { width: 128px; }
+    select, input.other-grade {
+      width: 100%;
+      min-width: 92px;
+      padding: 6px 8px;
+      border: 1px solid #b7c3cf;
+      border-radius: 6px;
+      background: white;
+      font-size: 16px;
+    }
+    input.other-grade { margin-top: 6px; }
+    select.graded, input.other-grade.graded { border-color: #7aa58a; background: #f3faf5; }
+    .note { color: var(--muted); font-size: 0.85rem; margin: 12px 0 28px; }
+    .status { min-height: 1.2em; color: var(--accent-2); font-size: 0.9rem; }
+    #exportPanel {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px;
+      margin: 0 0 12px;
+    }
+    #exportPanel a { color: var(--accent); font-weight: 600; }
+    #exportText { width: 100%; min-height: 140px; margin-top: 8px; font-size: 16px; }
+    @media (max-width: 720px) {
+      header, main { padding-left: 10px; padding-right: 10px; }
+      .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      table { width: 100%; min-width: 0; }
+      td.id, th:nth-child(2) { display: none; }
+      th, td { padding: 8px 6px; }
+      td.name { min-width: 7.2rem; }
+      td.inst { min-width: 0; }
+      select, input.other-grade { min-width: 78px; padding: 6px; }
+      th.grade, td.grade { width: 96px; }
+    }
+    @media (max-width: 360px) {
+      td.num, th.num { display: none; }
+      td.name { min-width: 6.2rem; font-size: 0.92rem; }
+      td.inst { font-size: 0.82rem; }
+      select, input.other-grade { min-width: 70px; font-size: 0.85rem; }
+      th.grade, td.grade { width: 82px; }
+    }
+    @media print {
+      body { background: white; }
+      .toolbar, .note, .status, #exportPanel { display: none !important; }
+      .table-wrap { border: 0; overflow: visible; }
+      td.id, th:nth-child(2) { display: table-cell; }
+      th { position: static; }
+      select, input.other-grade { border: 0; appearance: none; background: transparent; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Initiation into Mathematics 2026 — Student Grades</h1>
+    <p class="sub">26INMT03 · National Institute of Technology Kurukshetra · 21–26 December 2026</p>
+  </header>
+  <main>
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search by name, ID, or institute" aria-label="Search students">
+      <button type="button" id="saveGrades">Save</button>
+      <button type="button" id="exportCsv">Export CSV</button>
+      <button type="button" class="excel" id="exportXlsx">Export Excel</button>
+      <button type="button" class="pdf" id="exportPdf">Export PDF</button>
+      <button type="button" class="secondary" id="importGrades">Import grades</button>
+      <button type="button" class="secondary" id="clearGrades">Clear grades</button>
+      <input type="file" id="importFile" accept=".csv,.json,text/csv,application/json" hidden>
+    </div>
+    <div id="exportPanel" hidden>
+      <p id="exportHelp"></p>
+      <a id="exportLink" href="#" target="_blank" rel="noopener">Open exported file</a>
+      <button type="button" class="secondary" id="copyExport">Copy CSV text</button>
+      <textarea id="exportText" readonly hidden></textarea>
+    </div>
+    <div class="stats">
+      <span>Students: <strong id="totalCount">36</strong></span>
+      <span>Graded: <strong id="gradedCount">0</strong></span>
+      <span>Ungraded: <strong id="ungradedCount">36</strong></span>
+    </div>
+    <p class="status" id="status" role="status">Saved in this browser only</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="num">#</th>
+            <th>Selection ID</th>
+            <th>Name</th>
+            <th>Institute</th>
+            <th class="grade">Grade</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p class="note">Grades save in this browser only. They stay after Safari is closed. Clearing website data deletes them. Deleting only the list of visited pages does not. Grade choices: A, B+, B, B*, C+, C, C−, D, or Other.</p>
+  </main>
+  <script>
+    const GRADES = ["A", "B+", "B", "B*", "C+", "C", "C-", "D"];
+    const OTHER = "Other";
+    const STORAGE_KEY = "26INMT03-student-grades:" + location.pathname;
+    const STUDENTS = [
+      { id: "26INMT03-S0001", title: "Ms.", name: "Roli Pandey", institute: "Hansraj College, University of Delhi" },
+      { id: "26INMT03-S0002", title: "Mr.", name: "Aman Yadav", institute: "Kirori Mal College, University of Delhi" },
+      { id: "26INMT03-S0003", title: "Mr.", name: "Vishesh Yadav", institute: "Keshav Mahavidyalaya, University of Delhi" },
+      { id: "26INMT03-S0004", title: "Mr.", name: "Rohit Kumar", institute: "South Asian University, New Delhi" },
+      { id: "26INMT03-S0005", title: "Ms.", name: "Jayati", institute: "Indian Institute of Technology Ropar" },
+      { id: "26INMT03-S0006", title: "Ms.", name: "Jashanpreet Kaur", institute: "Government Mohindra College, Patiala" },
+      { id: "26INMT03-S0008", title: "Ms.", name: "Jyoti Goyal", institute: "Panjab University, Chandigarh" },
+      { id: "26INMT03-S0009", title: "Ms.", name: "Mannat Jain", institute: "Panjab University, Chandigarh" },
+      { id: "26INMT03-S0010", title: "Ms.", name: "Deveshi Sharma", institute: "Centre of Excellence Govt. Degree College Sanjauli, Shimla" },
+      { id: "26INMT03-S0011", title: "Ms.", name: "Rashmeet Kaur", institute: "Centre of Excellence Govt. Degree College Sanjauli" },
+      { id: "26INMT03-S0012", title: "Mr.", name: "Sahil", institute: "Centre of Excellence Govt. Degree College Sanjauli" },
+      { id: "26INMT03-S0013", title: "Mr.", name: "Gourav", institute: "NSCBM Govt. College Hamirpur" },
+      { id: "26INMT03-S0014", title: "Ms.", name: "Kritika", institute: "NSCBM Govt. College Hamirpur" },
+      { id: "26INMT03-S0015", title: "Ms.", name: "Shreya Kaushal", institute: "NSCBM Govt. College Hamirpur" },
+      { id: "26INMT03-S0016", title: "Ms.", name: "Sneha", institute: "Government College Daulatpur Chowk" },
+      { id: "26INMT03-S0017", title: "Ms.", name: "Ritu Sharma", institute: "Government College Daulatpur Chowk" },
+      { id: "26INMT03-S0018", title: "Ms.", name: "Jhalak Garg", institute: "AIAS, Amity University, Noida" },
+      { id: "26INMT03-S0019", title: "Ms.", name: "Anshika Tiwari", institute: "Harcourt Butler Technical University" },
+      { id: "26INMT03-S0020", title: "Ms.", name: "Meenal Vishnoi", institute: "Harcourt Butler Technical University" },
+      { id: "26INMT03-S0021", title: "Ms.", name: "Sanjana Mishra", institute: "Harcourt Butler Technical University" },
+      { id: "26INMT03-S0022", title: "Ms.", name: "Siddhi Gupta", institute: "Harcourt Butler Technical University" },
+      { id: "26INMT03-S0023", title: "Ms.", name: "Ichchha Maurya", institute: "University of Allahabad, Prayagraj" },
+      { id: "26INMT03-S0024", title: "Mr.", name: "Ganti Subhramanyam", institute: "Banaras Hindu University" },
+      { id: "26INMT03-S0025", title: "Mr.", name: "Utkarsh Mishra", institute: "Banaras Hindu University" },
+      { id: "26INMT03-S0026", title: "Mr.", name: "Avneesh Mishra", institute: "Government PG College Musafirkhana, Amethi" },
+      { id: "26INMT03-S0027", title: "Mr.", name: "Arpit Kumar", institute: "Bareilly College, Mahatma Jyotiba Phule Rohilkhand University" },
+      { id: "26INMT03-S0029", title: "Ms.", name: "Sakshi Chaube", institute: "Siddharth University, Kapilvastu" },
+      { id: "26INMT03-S0030", title: "Ms.", name: "Anushika Sharma", institute: "Manipal University Jaipur" },
+      { id: "26INMT03-S0031", title: "Ms.", name: "Tanisha Sharma", institute: "Banasthali Vidyapith" },
+      { id: "26INMT03-S0032", title: "Ms.", name: "Bhumika Jangir", institute: "Banasthali Vidyapith" },
+      { id: "26INMT03-S0033", title: "Ms.", name: "Aditi Chaturvedi", institute: "Central University of Rajasthan, Ajmer" },
+      { id: "26INMT03-S0034", title: "Ms.", name: "Manya Verma", institute: "Central University of Rajasthan, Ajmer" },
+      { id: "26INMT03-S0036", title: "Mr.", name: "Yash Ladiya", institute: "Government College Makronia Bujurg, Sagar (M.P.)" },
+      { id: "26INMT03-S0037", title: "Ms.", name: "Kritika Patel", institute: "Awadhesh Pratap Singh University Rewa (M.P.)" },
+      { id: "26INMT03-S0038", title: "Ms.", name: "Harshita Yadav", institute: "Awadhesh Pratap Singh University Rewa (M.P.)" },
+      { id: "26INMT03-S0039", title: "Ms.", name: "Naincy Mishra", institute: "Awadhesh Pratap Singh University Rewa (M.P.)" }
+    ];
+
+    const rowsEl = document.getElementById("rows");
+    const statusEl = document.getElementById("status");
+
+    function normalizeGrades(grades) {
+      const clean = {};
+      Object.keys(grades || {}).forEach(function (id) {
+        const value = grades[id] === "B-" ? "B*" : grades[id];
+        if (value) clean[id] = String(value);
+      });
+      return clean;
+    }
+    function loadGrades() {
+      try { return normalizeGrades(JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}")); }
+      catch (err) { return {}; }
+    }
+    function saveGrades(grades) {
+      grades = normalizeGrades(grades);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(grades));
+      return localStorage.getItem(STORAGE_KEY) === JSON.stringify(grades);
+    }
+    function currentRows() {
+      const grades = loadGrades();
+      return STUDENTS.map(function (s, i) {
+        return { sl: i + 1, id: s.id, title: s.title, name: s.name, institute: s.institute, grade: grades[s.id] || "" };
+      });
+    }
+    function setStatus(msg) { statusEl.textContent = msg; }
+    function updateStats() {
+      const rows = currentRows();
+      const graded = rows.filter(function (r) { return r.grade; }).length;
+      document.getElementById("totalCount").textContent = rows.length;
+      document.getElementById("gradedCount").textContent = graded;
+      document.getElementById("ungradedCount").textContent = rows.length - graded;
+    }
+    function gradesFromForm() {
+      const grades = Object.assign({}, loadGrades());
+      document.querySelectorAll("select[data-id]").forEach(function (sel) {
+        const id = sel.dataset.id;
+        let value = "";
+        if (sel.value === OTHER) {
+          const input = sel.parentElement.querySelector("input.other-grade");
+          value = input ? input.value.trim() : "";
+        } else value = sel.value;
+        if (value) grades[id] = value;
+        else delete grades[id];
+      });
+      return grades;
+    }
+    function render() {
+      const grades = loadGrades();
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      rowsEl.innerHTML = "";
+      STUDENTS.forEach(function (s, i) {
+        const hay = (s.id + " " + s.title + " " + s.name + " " + s.institute).toLowerCase();
+        if (q && hay.indexOf(q) === -1) return;
+        const tr = document.createElement("tr");
+        const grade = grades[s.id] || "";
+        tr.innerHTML =
+          '<td class="num">' + (i + 1) + "</td>" +
+          '<td class="id">' + s.id + "</td>" +
+          '<td class="name">' + s.title + " " + s.name + "</td>" +
+          '<td class="inst">' + s.institute + "</td>" +
+          '<td class="grade"></td>';
+        const sel = document.createElement("select");
+        sel.setAttribute("aria-label", "Grade for " + s.name);
+        sel.dataset.id = s.id;
+        const blank = document.createElement("option");
+        blank.value = "";
+        blank.textContent = "Select";
+        sel.appendChild(blank);
+        GRADES.forEach(function (g) {
+          const opt = document.createElement("option");
+          opt.value = g;
+          opt.textContent = g;
+          sel.appendChild(opt);
+        });
+        const otherOpt = document.createElement("option");
+        otherOpt.value = OTHER;
+        otherOpt.textContent = OTHER;
+        sel.appendChild(otherOpt);
+        const custom = Boolean(grade) && GRADES.indexOf(grade) === -1;
+        sel.value = custom ? OTHER : grade;
+        if (grade) sel.classList.add("graded");
+        const otherInput = document.createElement("input");
+        otherInput.type = "text";
+        otherInput.className = "other-grade";
+        otherInput.maxLength = 20;
+        otherInput.placeholder = "Enter grade";
+        otherInput.setAttribute("aria-label", "Other grade for " + s.name);
+        otherInput.value = custom ? grade : "";
+        otherInput.hidden = !custom;
+        if (custom) otherInput.classList.add("graded");
+        function persist(value) {
+          const next = loadGrades();
+          if (value) next[s.id] = value;
+          else delete next[s.id];
+          saveGrades(next);
+          sel.classList.toggle("graded", Boolean(value) || sel.value === OTHER);
+          otherInput.classList.toggle("graded", Boolean(value));
+          updateStats();
+          setStatus("Saved in this browser only");
+        }
+        sel.addEventListener("change", function () {
+          if (sel.value === OTHER) {
+            otherInput.hidden = false;
+            persist(otherInput.value.trim());
+            otherInput.focus();
+          } else {
+            otherInput.hidden = true;
+            otherInput.value = "";
+            persist(sel.value);
+          }
+        });
+        otherInput.addEventListener("input", function () { persist(otherInput.value.trim()); });
+        tr.lastElementChild.appendChild(sel);
+        tr.lastElementChild.appendChild(otherInput);
+        rowsEl.appendChild(tr);
+      });
+      updateStats();
+    }
+    function csvEscape(value) {
+      const text = String(value == null ? "" : value);
+      if (/[",\n]/.test(text)) return '"' + text.replace(/"/g, '""') + '"';
+      return text;
+    }
+    function isApplePhone() {
+      return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    }
+    function showExportFallback(url, filename, text) {
+      const panel = document.getElementById("exportPanel");
+      const link = document.getElementById("exportLink");
+      const help = document.getElementById("exportHelp");
+      const area = document.getElementById("exportText");
+      panel.hidden = false;
+      link.href = url;
+      link.textContent = "Open " + filename;
+      help.textContent = text ? "Copy the CSV text, or open the file." : "Open the file using the link below.";
+      area.hidden = false;
+      area.value = text || ("Open this link to view " + filename + ":\n" + url);
+      document.getElementById("copyExport").textContent = text ? "Copy CSV text" : "Copy link";
+    }
+    function downloadBlob(blob, filename, text) {
+      const url = URL.createObjectURL(blob);
+      showExportFallback(url, filename, text || "");
+      if (!isApplePhone()) {
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setStatus(filename + " downloaded.");
+        return;
+      }
+      setStatus(text ? "Copy the CSV text below, or open the file." : "Open the file using the link below.");
+    }
+    function confirmIfUngraded() {
+      const ungraded = currentRows().filter(function (r) { return !r.grade; }).length;
+      if (!ungraded || isApplePhone()) return true;
+      return confirm(ungraded + " student(s) still have no grade. Export anyway?");
+    }
+    function exportCsv() {
+      saveGrades(gradesFromForm());
+      if (!confirmIfUngraded()) return;
+      const header = ["SL", "Selection ID", "Title", "Name", "Institute", "Grade"];
+      const lines = [header.map(csvEscape).join(",")];
+      currentRows().forEach(function (r) {
+        lines.push([r.sl, r.id, r.title, r.name, r.institute, r.grade].map(csvEscape).join(","));
+      });
+      const csvText = "\uFEFF" + lines.join("\r\n");
+      downloadBlob(new Blob([csvText], { type: "text/csv;charset=utf-8" }), "26INMT03-student-grades.csv", csvText);
+    }
+    function xmlEscape(value) {
+      return String(value == null ? "" : value).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+    function colLetter(n) {
+      let s = "";
+      while (n > 0) {
+        const m = (n - 1) % 26;
+        s = String.fromCharCode(65 + m) + s;
+        n = Math.floor((n - 1) / 26);
+      }
+      return s;
+    }
+    function crc32(bytes) {
+      let c = ~0;
+      for (let i = 0; i < bytes.length; i++) {
+        c ^= bytes[i];
+        for (let k = 0; k < 8; k++) c = (c >>> 1) ^ (0xEDB88320 & -(c & 1));
+      }
+      return ~c >>> 0;
+    }
+    function u16(n) { return [n & 255, (n >>> 8) & 255]; }
+    function u32(n) { return [n & 255, (n >>> 8) & 255, (n >>> 16) & 255, (n >>> 24) & 255]; }
+    function zipStore(files) {
+      const encoder = new TextEncoder();
+      const locals = [];
+      const centrals = [];
+      let offset = 0;
+      files.forEach(function (file) {
+        const name = encoder.encode(file.name);
+        const data = typeof file.data === "string" ? encoder.encode(file.data) : file.data;
+        const crc = crc32(data);
+        const local = new Uint8Array([0x50, 0x4b, 0x03, 0x04, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0].concat(u32(crc), u32(data.length), u32(data.length), u16(name.length), [0, 0], Array.from(name), Array.from(data)));
+        const central = new Uint8Array([0x50, 0x4b, 0x01, 0x02, 20, 0, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0].concat(u32(crc), u32(data.length), u32(data.length), u16(name.length), [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], u32(offset), Array.from(name)));
+        locals.push(local);
+        centrals.push(central);
+        offset += local.length;
+      });
+      const centralSize = centrals.reduce(function (n, c) { return n + c.length; }, 0);
+      const end = new Uint8Array([0x50, 0x4b, 0x05, 0x06, 0, 0, 0, 0].concat(u16(files.length), u16(files.length), u32(centralSize), u32(offset), [0, 0]));
+      const out = new Uint8Array(offset + centralSize + end.length);
+      let p = 0;
+      locals.forEach(function (part) { out.set(part, p); p += part.length; });
+      centrals.forEach(function (part) { out.set(part, p); p += part.length; });
+      out.set(end, p);
+      return out;
+    }
+    function sheetXml(rows) {
+      const body = rows.map(function (row, r) {
+        const cells = row.map(function (value, c) {
+          const ref = colLetter(c + 1) + (r + 1);
+          return '<c r="' + ref + '" t="inlineStr"><is><t>' + xmlEscape(value) + "</t></is></c>";
+        }).join("");
+        return '<row r="' + (r + 1) + '">' + cells + "</row>";
+      }).join("");
+      return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>' + body + "</sheetData></worksheet>";
+    }
+    function exportXlsx() {
+      saveGrades(gradesFromForm());
+      if (!confirmIfUngraded()) return;
+      const table = [["SL", "Selection ID", "Title", "Name", "Institute", "Grade"]];
+      currentRows().forEach(function (r) { table.push([String(r.sl), r.id, r.title, r.name, r.institute, r.grade]); });
+      const files = [
+        { name: "[Content_Types].xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>' },
+        { name: "_rels/.rels", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>' },
+        { name: "xl/workbook.xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Grades" sheetId="1" r:id="rId1"/></sheets></workbook>' },
+        { name: "xl/_rels/workbook.xml.rels", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>' },
+        { name: "xl/worksheets/sheet1.xml", data: sheetXml(table) }
+      ];
+      downloadBlob(new Blob([zipStore(files)], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }), "26INMT03-student-grades.xlsx");
+    }
+    function pdfEscape(text) {
+      return String(text == null ? "" : text).replace(/[^\x20-\x7E]/g, "?").replace(/\\/g, "\\\\").replace(/\(/g, "\\(").replace(/\)/g, "\\)");
+    }
+    function wrapText(text, maxChars) {
+      const words = String(text).split(/\s+/);
+      const lines = [];
+      let line = "";
+      words.forEach(function (word) {
+        const next = line ? line + " " + word : word;
+        if (next.length <= maxChars) line = next;
+        else { if (line) lines.push(line); line = word; }
+      });
+      if (line) lines.push(line);
+      return lines.length ? lines : [""];
+    }
+    function buildPdf() {
+      const rows = currentRows();
+      const pageW = 842, pageH = 595, margin = 36;
+      const pages = [];
+      let y = 0;
+      let content = "";
+      function startPage() {
+        content = "";
+        y = pageH - margin;
+        content += "BT /F2 14 Tf 36 " + y + " Td (Initiation into Mathematics 2026 - Student Grades) Tj ET\n";
+        y -= 18;
+        content += "BT /F1 10 Tf 36 " + y + " Td (26INMT03  |  NIT Kurukshetra  |  21-26 December 2026) Tj ET\n";
+        y -= 22;
+        [[36, "#"], [62, "Selection ID"], [175, "Name"], [340, "Institute"], [700, "Grade"]].forEach(function (pair) {
+          content += "BT /F2 9 Tf " + pair[0] + " " + y + " Td (" + pair[1] + ") Tj ET\n";
+        });
+        y -= 14;
+      }
+      startPage();
+      rows.forEach(function (r) {
+        const nameLines = wrapText(r.title + " " + r.name, 26);
+        const instLines = wrapText(r.institute, 58);
+        const gradeLines = wrapText(r.grade || "-", 16);
+        const lineCount = Math.max(nameLines.length, instLines.length, gradeLines.length, 1);
+        const rowH = lineCount * 12 + 6;
+        if (y - rowH < 40) { pages.push(content); startPage(); }
+        content += "BT /F1 9 Tf 36 " + y + " Td (" + pdfEscape(r.sl) + ") Tj ET\n";
+        content += "BT /F1 9 Tf 62 " + y + " Td (" + pdfEscape(r.id) + ") Tj ET\n";
+        nameLines.forEach(function (line, i) { content += "BT /F1 9 Tf 175 " + (y - i * 12) + " Td (" + pdfEscape(line) + ") Tj ET\n"; });
+        instLines.forEach(function (line, i) { content += "BT /F1 9 Tf 340 " + (y - i * 12) + " Td (" + pdfEscape(line) + ") Tj ET\n"; });
+        gradeLines.forEach(function (line, i) { content += "BT /F2 10 Tf 700 " + (y - i * 12) + " Td (" + pdfEscape(line) + ") Tj ET\n"; });
+        y -= rowH;
+      });
+      pages.push(content);
+      const pageCount = pages.length;
+      const finalPages = pages.map(function (body, i) {
+        return body + "BT /F1 8 Tf 36 22 Td (Page " + (i + 1) + " of " + pageCount + ") Tj ET\n";
+      });
+      const objects = [];
+      objects.push("<< /Type /Catalog /Pages 2 0 R >>");
+      objects.push("<< /Type /Pages /Kids [" + finalPages.map(function (_, i) { return (3 + i * 2) + " 0 R"; }).join(" ") + "] /Count " + pageCount + " >>");
+      finalPages.forEach(function (body, i) {
+        const pageObj = 3 + i * 2;
+        objects.push("<< /Type /Page /Parent 2 0 R /MediaBox [0 0 " + pageW + " " + pageH + "] /Contents " + (pageObj + 1) + " 0 R /Resources << /Font << /F1 " + (3 + pageCount * 2) + " 0 R /F2 " + (4 + pageCount * 2) + " 0 R >> >> >>");
+        objects.push("<< /Length " + body.length + " >>\nstream\n" + body + "endstream");
+      });
+      objects.push("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>");
+      objects.push("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>");
+      let pdf = "%PDF-1.4\n";
+      const offsets = [0];
+      objects.forEach(function (obj, i) {
+        offsets.push(pdf.length);
+        pdf += (i + 1) + " 0 obj\n" + obj + "\nendobj\n";
+      });
+      const xref = pdf.length;
+      pdf += "xref\n0 " + (objects.length + 1) + "\n0000000000 65535 f \n";
+      for (let i = 1; i <= objects.length; i++) pdf += String(offsets[i]).padStart(10, "0") + " 00000 n \n";
+      pdf += "trailer\n<< /Size " + (objects.length + 1) + " /Root 1 0 R >>\nstartxref\n" + xref + "\n%%EOF";
+      return pdf;
+    }
+    function exportPdf() {
+      saveGrades(gradesFromForm());
+      if (!confirmIfUngraded()) return;
+      downloadBlob(new Blob([buildPdf()], { type: "application/pdf" }), "26INMT03-student-grades.pdf");
+    }
+    function parseCsv(text) {
+      const rows = [];
+      let row = [];
+      let cell = "";
+      let quoted = false;
+      const src = String(text || "").replace(/^\uFEFF/, "");
+      for (let i = 0; i < src.length; i++) {
+        const ch = src[i];
+        if (quoted) {
+          if (ch === '"' && src[i + 1] === '"') { cell += '"'; i++; }
+          else if (ch === '"') quoted = false;
+          else cell += ch;
+        } else if (ch === '"') quoted = true;
+        else if (ch === ",") { row.push(cell); cell = ""; }
+        else if (ch === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+        else if (ch !== "\r") cell += ch;
+      }
+      if (cell || row.length) { row.push(cell); rows.push(row); }
+      return rows;
+    }
+    function importGradesFromText(text, filename) {
+      const grades = {};
+      if (/\.json$/i.test(filename || "") || String(text).trim().charAt(0) === "{") {
+        const data = JSON.parse(text);
+        Object.keys(data || {}).forEach(function (id) { if (data[id]) grades[id] = data[id]; });
+      } else {
+        const rows = parseCsv(text);
+        const header = (rows[0] || []).map(function (h) { return String(h).trim().toLowerCase(); });
+        const idCol = header.indexOf("selection id");
+        const gradeCol = header.indexOf("grade");
+        rows.slice(1).forEach(function (row) {
+          const id = idCol >= 0 ? row[idCol] : "";
+          const grade = gradeCol >= 0 ? row[gradeCol] : "";
+          if (id && grade) grades[id] = grade;
+        });
+      }
+      saveGrades(grades);
+      render();
+      setStatus("Imported grades saved in this browser only");
+    }
+
+    document.getElementById("search").addEventListener("input", render);
+    document.getElementById("saveGrades").addEventListener("click", function () {
+      const ok = saveGrades(gradesFromForm());
+      updateStats();
+      setStatus(ok ? "Saved in this browser only" : "This browser could not keep the grades.");
+    });
+    document.getElementById("exportCsv").addEventListener("click", exportCsv);
+    document.getElementById("exportXlsx").addEventListener("click", exportXlsx);
+    document.getElementById("exportPdf").addEventListener("click", exportPdf);
+    document.getElementById("importGrades").addEventListener("click", function () {
+      document.getElementById("importFile").click();
+    });
+    document.getElementById("importFile").addEventListener("change", function (event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function () {
+        try { importGradesFromText(String(reader.result || ""), file.name); }
+        catch (err) { setStatus("Could not read that file."); }
+        event.target.value = "";
+      };
+      reader.readAsText(file);
+    });
+    document.getElementById("copyExport").addEventListener("click", function () {
+      const area = document.getElementById("exportText");
+      area.hidden = false;
+      area.focus();
+      area.select();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(area.value).then(function () { setStatus("CSV text copied."); }).catch(function () {
+          setStatus("Select the CSV text and copy it.");
+        });
+      } else setStatus("Select the CSV text and copy it.");
+    });
+    document.getElementById("clearGrades").addEventListener("click", function () {
+      if (!confirm("Clear all saved grades?")) return;
+      localStorage.removeItem(STORAGE_KEY);
+      render();
+      setStatus("Grades cleared.");
+    });
+    window.addEventListener("pagehide", function () { saveGrades(gradesFromForm()); });
+    render();
+    setStatus(Object.keys(loadGrades()).length ? "Saved in this browser only" : "Grades save in this browser only");
+  </script>
+</body>
+</html>
