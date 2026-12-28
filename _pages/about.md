@@ -15,7 +15,12 @@ profile:
   #   <p>Gujarat 388 120, INDIA.</p>
 
 news: true  # includes a list of news items
-latest_posts: false #true  # includes a list of the newest posts
+announcements:
+  enabled: true
+  scrollable: true
+  limit: 5
+latest_posts:
+  enabled: false
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # true  # includes social icons at the bottom of the page
 ---

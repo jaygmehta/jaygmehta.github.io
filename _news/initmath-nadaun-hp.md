@@ -15,13 +15,13 @@ The Group Photo of Init Math HP camp at [Sidharth College, Nadaun, Himachal Prad
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathNadaun/IMG_6250.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathNadaun/IMG_6250.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Group Photo in front of Sidharth College Gate: Init Math Nadaun (HP), October 9-14, 2023.
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathNadaun/IMG_6267.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathNadaun/IMG_6267.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Group Photo with all College Faculty, Resource Persons, Mentors, and the Local Coordinator, Init Math Nadaun, HP.
         </div>
@@ -38,19 +38,19 @@ On the first Sunday, June 4th, 2023, after a week of the camp, our special visit
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathNadaun/imhp1.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathNadaun/imhp1.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Classroom Session
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathNadaun/imhp2.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathNadaun/imhp2.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Classroom Session
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathNadaun/imhp3.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathNadaun/imhp3.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Classroom Session
         </div>
@@ -59,19 +59,19 @@ On the first Sunday, June 4th, 2023, after a week of the camp, our special visit
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathNadaun/IMG_6166.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathNadaun/IMG_6166.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Welcomed during inauguration by the Principal, Sidharth College, Nadaun, HP
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathNadaun/IMG_6501.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathNadaun/IMG_6501.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Felicitated by the Principal, Sidharth College, Nadaun, HP in the Valedictory
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathNadaun/IMG_6260.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathNadaun/IMG_6260.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             A group photo from the ground floor above ground floor on the hilly terrain of the college campus in Himachal Pradesh.
         </div>

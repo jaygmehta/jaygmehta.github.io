@@ -15,13 +15,13 @@ The Group Photo of Init Math HP camp at [National Institute of Technology (NIT) 
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMath-NITH-HP/IMG_8821.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMath-NITH-HP/IMG_8821.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Group Photo in the campus of NITH with the Registrar madam: Init Math (HP), September 16-21, 2024.
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMath-NITH-HP/IMG_8838.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMath-NITH-HP/IMG_8838.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Group Photo of the InitMath participants in front of the Administrative Block, Init Math NITH, HP.
         </div>
@@ -38,19 +38,19 @@ On the first Sunday, June 4th, 2023, after a week of the camp, our special visit
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMath-NITH-HP/IMG_8757.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMath-NITH-HP/IMG_8757.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Classroom Session (First Day)
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMath-NITH-HP/IMG_8844.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMath-NITH-HP/IMG_8844.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Classroom Session 
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMath-NITH-HP/IMG_8845.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMath-NITH-HP/IMG_8845.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Classroom Session
         </div>
@@ -59,19 +59,19 @@ On the first Sunday, June 4th, 2023, after a week of the camp, our special visit
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMath-NITH-HP/IMG_8951.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMath-NITH-HP/IMG_8951.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Felicitated in the Valedictory by the Registrar Dr. Archana Santosh Nanoty, NIT Hamirpur, HP
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMath-NITH-HP/IMG_8880.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMath-NITH-HP/IMG_8880.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Thanking Dr. Satyanarayan at the end of the InitMath programme
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMath-NITH-HP/IMG_8969.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMath-NITH-HP/IMG_8969.jpeg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Addressing some feedback from the students in the Valedictory.
         </div>

@@ -15,13 +15,13 @@ The Group Photo of Init Math Sagar camp at Dr. Harisingh Gour Vishwavidyalaya, S
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathSagar/IMG_5168.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathSagar/IMG_5168.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Group Photo: Init Math Sagar (MP), September 4-9, 2023.
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathSagar/volunteers.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathSagar/volunteers.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Group Photo with Resource Persons, Mentors, Volunteers, and the Local Coordinator, Init Math Sagar, MP.
         </div>
@@ -38,19 +38,19 @@ On the first Sunday, June 4th, 2023, after a week of the camp, our special visit
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathSagar/InitMath-session.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathSagar/InitMath-session.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Discussing Foundations
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathSagar/class.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathSagar/class.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Ananth Sir assisting me and giving different examples to students
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathSagar/discussion.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathSagar/discussion.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Discussion time
         </div>
@@ -59,19 +59,19 @@ On the first Sunday, June 4th, 2023, after a week of the camp, our special visit
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathSagar/teachersday.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathSagar/teachersday.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             A memento given to me by the Local Coordinator Punam Ma'am on Teacher's Day, Tuesday, 5th September, 2023 (2nd Day of Init Math)
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathSagar/valedictory.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathSagar/valedictory.JPG" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             A memento given to me by the Head of the Dept. Prof. Shukla, Dr. Harisingh Gour Vishwavidyalaya, Sagar in the Valedictory
         </div>
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/InitMathSagar/IMG5138.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/InitMathSagar/IMG5138.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
         <div class="caption">
             Banner of Init Math Sagar outside the Maharshi Kannad Building, Dr. Harisingh Gour Vishwavidyalaya, Sagar, MP.
         </div>

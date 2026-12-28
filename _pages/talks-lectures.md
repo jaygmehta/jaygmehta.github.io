@@ -1,4 +1,5 @@
 ---
+pretty_table: true
 layout: page
 permalink: /talks-lectures/
 title: invited talks/lectures

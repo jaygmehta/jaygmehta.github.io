@@ -1,0 +1,97 @@
+<ul class="card-text font-weight-light list-group list-group-flush">
+    {% for content in entry.contents %}
+      <li class="list-group-item">
+        <div class="row">
+          {% if content.year %}
+            {% if content.location %}
+              <div class="col-xs-4 col-sm-4 col-md-4 text-center date-column">
+            {% else %}
+              <div class="col-xs-2 col-sm-2 col-md-2 text-center date-column">
+            {% endif %}
+              <table class="table-cv">
+                <tbody>
+                  <tr>
+                    <td>
+                      <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
+                        {{ content.year }}
+                      </span>
+                    </td>
+                  </tr>
+                  {% if content.location %}
+                    <tr>
+                      <td>
+                        <p class="location">
+                          <i class="fa-solid fa-location-dot iconlocation"></i>
+                          {% if content.location_url %}
+                            <a href="{{ content.location_url }}" target="_blank" rel="noopener noreferrer">{{ content.location }}</a>
+                          {% else %}
+                            <a href="https://www.google.com/maps/search/?api=1&query={{ content.location | url_encode }}" target="_blank" rel="noopener noreferrer">{{ content.location }}</a>
+                          {% endif %}
+                        </p>
+                      </td>
+                    </tr>
+                  {% endif %}
+                </tbody>
+              </table>
+            </div>
+          {% endif %}
+          {% if content.location %}
+            <div class="col-xs-8 col-sm-8 col-md-8 mt-2 mt-md-0">
+          {% else %}
+            <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+          {% endif %}
+            {% if content.title %}
+            <h6 class="title font-weight-bold ml-1 ml-md-4">{{content.title}}</h6>
+            {% endif %}
+            {% if content.institution %}
+            <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem;">{{content.institution}}</h6>
+            {% endif %}
+            {% if content.description %}
+              <ul class="items">
+                {% for item in content.description %}
+                  <li>
+                    {% if item.contents %}
+                      <span class="item-title">{{ item.title }}</span>
+                      <ul class="subitems">
+                      {% for subitem in item.contents %}
+                        <li><span class="subitem">{{ subitem }}</span></li>
+                      {% endfor %}
+                      </ul>
+                    {% else %}
+                      <span class="item">{{ item }}</span>
+                    {% endif %}
+                  </li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+            {% if content.items %}
+              <ul class="items">
+                {% for item in content.items %}
+                  <li>
+                    {% if item.contents %}
+                      <span class="item-title">{{ item.title }}</span>
+                      <ul class="subitems">
+                      {% for subitem in item.contents %}
+                        <li><span class="subitem">{{ subitem }}</span></li>
+                      {% endfor %}
+                      </ul>
+                    {% elsif item.location or item.name %}
+                      {% if item.name %}<span class="item">{{ item.name }}</span>{% endif %}
+                      {% if item.location %}
+                        <p class="location">
+                          <i class="fa-solid fa-location-dot iconlocation"></i>
+                          <a href="https://www.google.com/maps/search/?api=1&query={{ item.location | url_encode }}" target="_blank" rel="noopener noreferrer">{{ item.location }}</a>
+                        </p>
+                      {% endif %}
+                    {% else %}
+                      <span class="item">{{ item }}</span>
+                    {% endif %}
+                  </li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+          </div>
+        </div>
+      </li>
+    {% endfor %}
+    </ul>
