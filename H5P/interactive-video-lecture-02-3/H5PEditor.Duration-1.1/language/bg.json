@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "exceedsMin": "\":property\" надминава минималната стойност на :min.",
-    "fromBiggerThanTo": "\"From\" трябва да бъде преди \"To\".",
-    "invalidTime": "\":property\" съдържа невалиден формат за време."
-  }
-}
+{"libraryStrings":{"exceedsMin":"\":property\" надминава минималната стойност на :min.","fromBiggerThanTo":"\"From\" трябва да бъде преди \"To\".","invalidTime":"\":property\" съдържа невалиден формат за време."}}

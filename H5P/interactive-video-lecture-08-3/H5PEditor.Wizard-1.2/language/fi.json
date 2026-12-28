@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "previousStep": "Edellinen askel",
-    "nextStep": "Seuraava askel",
-    "step": "Askel :index"
-  }
-}
+{"libraryStrings":{"previousStep":"Edellinen askel","nextStep":"Seuraava askel","step":"Askel :index"}}

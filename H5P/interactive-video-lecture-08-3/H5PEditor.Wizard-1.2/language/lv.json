@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "nextStep": "Nākamais solis",
-    "step": "Solis :index",
-    "previousStep": "Iepriekšējais solis"
-  }
-}
+{"libraryStrings":{"nextStep":"Nākamais solis","step":"Solis :index","previousStep":"Iepriekšējais solis"}}

@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "exceedsMin": "\":property\" ylittää minimiarvon :min.",
-    "fromBiggerThanTo": "\"From\" pitää olla aiempi kuin \"To\".",
-    "invalidTime": "\":property\" sisältää virheellisen aikaformaatin"
-  }
-}
+{"libraryStrings":{"exceedsMin":"\":property\" ylittää minimiarvon :min.","fromBiggerThanTo":"\"From\" pitää olla aiempi kuin \"To\".","invalidTime":"\":property\" sisältää virheellisen aikaformaatin"}}

@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "previousStep": "Предишна стъпка",
-    "nextStep": "Следваща стъпка",
-    "step": "Стъпка :index"
-  }
-}
+{"libraryStrings":{"previousStep":"Предишна стъпка","nextStep":"Следваща стъпка","step":"Стъпка :index"}}

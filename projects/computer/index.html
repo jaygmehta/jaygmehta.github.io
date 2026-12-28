@@ -1,245 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-
-  <!-- Head -->
-  <head>
-<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">    <!-- Metadata, OpenGraph and Schema.org -->
-    
-
-    <!-- Standard metadata -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Computer Programming and Software | Dr. Jay Mehta</title>
-    <meta name="author" content="Jay  Mehta">
-    <meta name="description" content="Semester III (PS03EMTH32) &lt;br&gt; old course &lt;br&gt; same as Sem IV (PS04EMTH32)">
-    <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website">
-
-
-    <!-- Bootstrap & MDB -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha256-DF7Zhf293AJxJNTmh5zhoYYIMs2oXitRfBjY+9L//AY=" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
-
-    <!-- Bootstrap Table -->
-    <link defer rel="stylesheet" href="https://unpkg.com/bootstrap-table@1.21.4/dist/bootstrap-table.min.css">
-
-    <!-- Fonts & Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/all.min.css" integrity="sha256-mUZM63G8m73Mcidfrv5E+Y61y7a12O5mW4ezU3bxqW4=" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.1/css/academicons.min.css" integrity="sha256-i1+4qU2G2860dGGIOJscdC30s9beBXjFfzjWLjBRsBg=" crossorigin="anonymous">
-    <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons">
-
-    <!-- Code Syntax Highlighting -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jwarby/jekyll-pygments-themes@master/github.css" media="" id="highlight_theme_light">
-
-    
-
-    <!-- Styles -->
-    
-    <link rel="shortcut icon" href="/assets/img/j.png">
-    
-    <link rel="stylesheet" href="/assets/css/main.css">
-    <link rel="canonical" href="https:jaygmehta.com/projects/computer/">
-
-    <!-- Dark Mode -->
-    
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jwarby/jekyll-pygments-themes@master/native.css" media="none" id="highlight_theme_dark">
-
-    <script src="/assets/js/theme.js"></script>
-    <script src="/assets/js/dark_mode.js"></script>
-    
-
-  </head>
-
-  <!-- Body -->
-  <body class="fixed-top-nav sticky-bottom-footer">
-
-    <!-- Header -->
-    <header>
-
-      <!-- Nav Bar -->
-      <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top">
-        <div class="container">
-          <a class="navbar-brand title font-weight-lighter" href="/">Dr. Jay Mehta</a>
-          <!-- Navbar Toggle -->
-          <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="sr-only">Toggle navigation</span>
-            <span class="icon-bar top-bar"></span>
-            <span class="icon-bar middle-bar"></span>
-            <span class="icon-bar bottom-bar"></span>
-          </button>
-
-          <div class="collapse navbar-collapse text-right" id="navbarNav">
-            <ul class="navbar-nav ml-auto flex-nowrap">
-
-              <!-- About -->
-              <li class="nav-item ">
-                <a class="nav-link" href="/">about</a>
-              </li>
-              
-
-              <!-- Other pages -->
-              <li class="nav-item dropdown ">
-                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">publications</a>
-                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown">
-                  <a class="dropdown-item" href="/journal/">journal</a>
-                  <div class="dropdown-divider"></div>
-                  <a class="dropdown-item" href="/preprints/">preprints</a>
-                  <div class="dropdown-divider"></div>
-                  <a class="dropdown-item" href="/books/">books</a>
-                  <div class="dropdown-divider"></div>
-                  <a class="dropdown-item" href="/book-chapters/">book chapters</a>
-                </div>
-              </li>
-              <li class="nav-item ">
-                <a class="nav-link" href="/cv/">cv</a>
-              </li>
-              <li class="nav-item dropdown ">
-                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">teaching</a>
-                <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown">
-                  <a class="dropdown-item" href="/semester-courses/">semester courses</a>
-                  <div class="dropdown-divider"></div>
-                  <a class="dropdown-item" href="/nep-courses/">NEP courses</a>
-                  <div class="dropdown-divider"></div>
-                  <a class="dropdown-item" href="/other-courses/">other courses</a>
-                  <div class="dropdown-divider"></div>
-                  <a class="dropdown-item" href="/talks-lectures/">invited talks/lectures</a>
-                </div>
-              </li>
-              <li class="nav-item ">
-                <a class="nav-link" href="/contact/">contact</a>
-              </li>
-
-              <!-- Toogle theme mode -->
-              <li class="toggle-container">
-                <button id="light-toggle" title="Change theme">
-                  <i class="fas fa-moon"></i>
-                  <i class="fas fa-sun"></i>
-                </button>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-
-      <!-- Scrolling Progress Bar -->
-      <progress id="progress" value="0">
-        <div class="progress-container">
-          <span class="progress-bar"></span>
-        </div>
-      </progress>
-    </header>
-
-
-    <!-- Content -->
-    <div class="container mt-5">
-      
-        <!-- page.html -->
-        <div class="post">
-
-          <header class="post-header">
-            <h1 class="post-title">Computer Programming and Software</h1>
-            <p class="post-description">Semester III (PS03EMTH32) <br> old course <br> same as Sem IV (PS04EMTH32)</p>
-          </header>
-
-        </div>
-        <article>
-          
-          <div id="table-of-contents">
-            <ul id="toc" class="section-nav">
-<li class="toc-entry toc-h2">
-<a href="#syllabus">Syllabus</a>
-<ul>
-<li class="toc-entry toc-h3"><a href="#reference-books">Reference Books</a></li>
-<li class="toc-entry toc-h3"><a href="#practicals">Practicals</a></li>
-</ul>
-</li>
-<li class="toc-entry toc-h2">
-<a href="#programs-code">Programs’ code</a>
-<ul>
-<li class="toc-entry toc-h4"><a href="#1-to-find-the-maximum-of-a-given-list-of-numbers">1. To find the maximum of a given list of numbers.</a></li>
-<li class="toc-entry toc-h4"><a href="#2a-to-check-whether-a-given-number-is-odd-or-even">2(a). To check whether a given number is odd or even</a></li>
-<li class="toc-entry toc-h4"><a href="#2b-to-check-whether-a-given-year-is-a-leap-year-or-not">2(b). To check whether a given year is a leap year or not.</a></li>
-<li class="toc-entry toc-h4"><a href="#3-to-find-the-real-roots-of-a-quadratic-equation">3. To find the real roots of a quadratic equation.</a></li>
-<li class="toc-entry toc-h4"><a href="#4-to-compute-n-factorial-of-a-given-non-negative-integer-n">4. To compute \(n!\) (factorial of a given non-negative integer \(n\)).</a></li>
-<li class="toc-entry toc-h4"><a href="#5a-to-check-whether-a-given-number-is-prime-or-not">5(a). To check whether a given number is prime or not.</a></li>
-<li class="toc-entry toc-h4"><a href="#5b-to-list-all-prime-numbers-within-a-given-range">5(b). To list all prime numbers within a given range.</a></li>
-<li class="toc-entry toc-h4"><a href="#5c-to-factorize-a-given-number">5(c). To factorize a given number.</a></li>
-<li class="toc-entry toc-h4"><a href="#5d-to-print-the-nrm-th-prime">5(d). To print the \(n^{\rm th}\) prime.</a></li>
-<li class="toc-entry toc-h4"><a href="#6-manipulation-of-numbers-to-check-whether-a-given-number-is-perfect-or-not-to-check-whether-a-given-number-is-palindrome-or-not-to-compute-the-sum-of-digits-of-a-given-number-to-compute-the-sum-of-squares-of-the-digits-to-print-a-given-number-in-reverse-order-of-its-digits">6. Manipulation of numbers: to check whether a given number is perfect or not, to check whether a given number is palindrome or not, to compute the sum of digits of a given number, to compute the sum of squares of the digits, to print a given number in reverse order of its digits.</a></li>
-<li class="toc-entry toc-h4"><a href="#7a-to-compute-gcd-and-lcm-of-two-numbers">7(a). To compute GCD and LCM of two numbers.</a></li>
-<li class="toc-entry toc-h4"><a href="#7b-to-evaluate-the-function-phin-for-a-given-positive-integer-n">7(b). To evaluate the function \(\phi(n)\) for a given positive integer \(n\).</a></li>
-<li class="toc-entry toc-h4"><a href="#7c-to-evaluate-the-m%C3%B6bius-function-mun-for-a-given-positive-integer-n">7(c). To evaluate the Möbius function \(\mu(n)\) for a given positive integer \(n\).</a></li>
-<li class="toc-entry toc-h4"><a href="#8a-to-generate-fibonacci-sequence">8(a). To generate Fibonacci sequence.</a></li>
-<li class="toc-entry toc-h4"><a href="#8b-to-compute-the-sum-of-the-series-and-hence-evaluate-ex-sinx-cosx-tanx-sinhx-coshx-terminate-the-program-after-n-terms-of-the-series-or-terminate-the-program-at-the-desired-level-of-accuracy">8(b). To compute the sum of the series and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\), \(\cosh(x)\) (terminate the program after n terms of the series or terminate the program at the desired level of accuracy).</a></li>
-</ul>
-</li>
-<li class="toc-entry toc-h2"><a href="#lecture-notes">Lecture Notes</a></li>
-</ul>
-          </div>
-          <hr>
-          
-          <div id="markdown-content">
-            <h2 id="syllabus">Syllabus</h2>
-<!-- The below command span will be used if we change first line layout to page instead of post -->
-<!-- <span style="font-size:1.3em;"> **Syllabus** </span> -->
-
-<table>
-  <tbody>
-    <tr>
-      <td><strong>Unit-I</strong></td>
-      <td>The Basics: Literal constants, numbers, strings, variables, identifier naming, data types, objects, logical and physical lines, indentation. Operators, operator precedence, expressions. Control flow: the if statement, the while statement, the for loop, the break statement, the continue statement.</td>
-    </tr>
-    <tr>
-      <td><strong>Unit-II</strong></td>
-      <td>Functions: Defining a function, local variables, default argument values, keyword arguments, the return statement, DocStrings. Modules: using the sys module, the from import statement, creating modules, the dir() function.</td>
-    </tr>
-    <tr>
-      <td><strong>Unit-III &amp; IV</strong></td>
-      <td>List of computer practicals.</td>
-    </tr>
-  </tbody>
-</table>
-
-<p><br></p>
-
-<h3 id="reference-books">Reference Books</h3>
-
-<ol>
-  <li>Swaroop C. H., A byte of Python.</li>
-  <li>James Payne, Beginning Python: Using Python 2.6 and Python 3, Wiley India, 2010.</li>
-  <li>Amit Saha, Doing Math with Python, No Starch Press (2015).</li>
-  <li>SCILAB - A Free software to MATLAB by Er. Hema Ramachandran and Dr. Achuthsankar S. Nair., S. Chand and Company Ltd. (2008).</li>
-</ol>
-
-<p><br></p>
-
-<h3 id="practicals">Practicals</h3>
-
-<ol>
-  <li>To find the minimum/maximum of a given list of numbers.</li>
-  <li>To check whether a given number is odd or even. To check whether a given year is a leap year or not.</li>
-  <li>To find the real roots of a quadratic equation.</li>
-  <li>To compute \(n!\), \(a^n\), sum and average of a list of numbers. To prepare the result of a student.</li>
-  <li>Primality lists: To check whether a given number is prime or not, to list all the prime numbers within a given range, to factorize a number.</li>
-  <li>Manipulation of numbers: to check whether a given number is perfect or not, to check whether a given number is palindrome or not, to compute the sum of digits of a given number, to compute the sum of squares of the digits, to print a given number in reverse order of its digits.</li>
-  <li>To compute GCD and LCM of two numbers, to evaluate the functions \(\sigma(n)\), \(\tau(n)\), \(\phi(n)\), \(\mu(n)\) for a given positive integer \(n\).</li>
-  <li>To generate Fibonacci sequence and Lucas sequences; to compute the sum of the series
-and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\), \(\cosh(x)\) (terminate the program after n terms of the series or terminate the program at the desired level of accuracy).</li>
-  <li>Basics of Scilab 1: Sum of matrices, determinant of a matrix, product of matrices, inverse of a matrix, row reduced echelon form.</li>
-  <li>Basics of Scilab 2: Plotting Cartesian, polar and parametric curves, commands for plotting functions.</li>
-</ol>
-
-<hr>
-
-<h2 id="programs-code">Programs’ code</h2>
-<p>Codes of some programs (need not be in the best and efficient form) from the above syllabus of python programming are given below. You may try it out by clicking on the Output button and on Run to execture the code.</p>
-
-<h4 id="1-to-find-the-maximum-of-a-given-list-of-numbers">1. To find the maximum of a given list of numbers.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code1">Code</button></p>
-<div id="code1" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Computer Programming and Software | Dr. Jay Mehta </title> <meta name="author" content="Jay Mehta"> <meta name="description" content="Semester III (PS03EMTH32) &lt;br&gt; old course &lt;br&gt; same as Sem IV (PS04EMTH32)"> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 800px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link rel="stylesheet" href="/assets/css/bootstrap-compat.css?v=aa8aa1241f76708eaa8c8fad88fe7955"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/j.png?v=e22be944fa0f716a4c2e2fa1276cd7a6"> <link rel="apple-touch-icon" href="/assets/img/j.png?v=e22be944fa0f716a4c2e2fa1276cd7a6"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https:jaygmehta.com/projects/computer/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Dr. Jay Mehta </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">publications </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/journal/">journal</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/preprints/">preprints</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/books/">books</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/book-chapters/">book chapters</a> </div> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">teaching </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/semester-courses/">semester courses</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/nep-courses/">NEP courses</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/other-courses/">other courses</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/talks-lectures/">invited talks/lectures</a> </div> </li> <li class="nav-item "> <a class="nav-link" href="/contact/">contact </a> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Computer Programming and Software</h1> <p class="post-description">Semester III (PS03EMTH32) <br> old course <br> same as Sem IV (PS04EMTH32)</p> </header> <article> <h2 id="syllabus">Syllabus</h2> <table> <tbody> <tr> <td><strong>Unit-I</strong></td> <td>The Basics: Literal constants, numbers, strings, variables, identifier naming, data types, objects, logical and physical lines, indentation. Operators, operator precedence, expressions. Control flow: the if statement, the while statement, the for loop, the break statement, the continue statement.</td> </tr> <tr> <td><strong>Unit-II</strong></td> <td>Functions: Defining a function, local variables, default argument values, keyword arguments, the return statement, DocStrings. Modules: using the sys module, the from import statement, creating modules, the dir() function.</td> </tr> <tr> <td><strong>Unit-III &amp; IV</strong></td> <td>List of computer practicals.</td> </tr> </tbody> </table> <p><br></p> <h3 id="reference-books">Reference Books</h3> <ol> <li>Swaroop C. H., A byte of Python.</li> <li>James Payne, Beginning Python: Using Python 2.6 and Python 3, Wiley India, 2010.</li> <li>Amit Saha, Doing Math with Python, No Starch Press (2015).</li> <li>SCILAB - A Free software to MATLAB by Er. Hema Ramachandran and Dr. Achuthsankar S. Nair., S. Chand and Company Ltd. (2008).</li> </ol> <p><br></p> <h3 id="practicals">Practicals</h3> <ol> <li>To find the minimum/maximum of a given list of numbers.</li> <li>To check whether a given number is odd or even. To check whether a given year is a leap year or not.</li> <li>To find the real roots of a quadratic equation.</li> <li>To compute \(n!\), \(a^n\), sum and average of a list of numbers. To prepare the result of a student.</li> <li>Primality lists: To check whether a given number is prime or not, to list all the prime numbers within a given range, to factorize a number.</li> <li>Manipulation of numbers: to check whether a given number is perfect or not, to check whether a given number is palindrome or not, to compute the sum of digits of a given number, to compute the sum of squares of the digits, to print a given number in reverse order of its digits.</li> <li>To compute GCD and LCM of two numbers, to evaluate the functions \(\sigma(n)\), \(\tau(n)\), \(\phi(n)\), \(\mu(n)\) for a given positive integer \(n\).</li> <li>To generate Fibonacci sequence and Lucas sequences; to compute the sum of the series and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\), \(\cosh(x)\) (terminate the program after n terms of the series or terminate the program at the desired level of accuracy).</li> <li>Basics of Scilab 1: Sum of matrices, determinant of a matrix, product of matrices, inverse of a matrix, row reduced echelon form.</li> <li>Basics of Scilab 2: Plotting Cartesian, polar and parametric curves, commands for plotting functions.</li> </ol> <hr> <h2 id="programs-code">Programs’ code</h2> <p>Codes of some programs (need not be in the best and efficient form) from the above syllabus of python programming are given below. You may try it out by clicking on the Output button and on Run to execture the code.</p> <h4 id="1-to-find-the-maximum-of-a-given-list-of-numbers">1. To find the maximum of a given list of numbers.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code1">Code</button></p> <div id="code1" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -255,8 +20,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 13
 14
 15
-</pre></td>
-<td class="code"><pre><span class="n">lst</span> <span class="o">=</span> <span class="p">[]</span>
+</pre></td> <td class="code"><pre><span class="n">lst</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="n">n</span><span class="o">=</span><span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">How many numbers are there? </span><span class="sh">'</span><span class="p">))</span>
 
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nf">range</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
@@ -271,51 +35,20 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
         <span class="n">maxi</span><span class="o">=</span><span class="n">lst</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">Maximum computed manually is: </span><span class="sh">'</span><span class="p">,</span> <span class="n">maxi</span><span class="p">)</span>
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">Maximum number from the list is: </span><span class="sh">'</span><span class="p">,</span> <span class="nf">max</span><span class="p">(</span><span class="n">lst</span><span class="p">))</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output1">Output</button></p>
-<div id="output1" class="collapse">
-<iframe src="https://trinket.io/embed/python3/67694a55e5?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<hr>
-
-<h4 id="2a-to-check-whether-a-given-number-is-odd-or-even">2(a). To check whether a given number is odd or even</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code2a">Code</button></p>
-<div id="code2a" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output1">Output</button></p> <div id="output1" class="collapse"> <iframe src="https://trinket.io/embed/python3/67694a55e5?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <hr> <h4 id="2a-to-check-whether-a-given-number-is-odd-or-even">2(a). To check whether a given number is odd or even</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code2a">Code</button></p> <div id="code2a" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
 4
 5
 6
-</pre></td>
-<td class="code"><pre><span class="c1"># Program to check whether a number is odd or even
+</pre></td> <td class="code"><pre><span class="c1"># Program to check whether a number is odd or even
 </span><span class="n">n</span><span class="o">=</span><span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Enter your number: </span><span class="sh">'</span><span class="p">))</span>
 <span class="k">if</span> <span class="n">n</span><span class="o">%</span><span class="mi">2</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">Your entered number</span><span class="sh">'</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="sh">'</span><span class="s">is even</span><span class="sh">'</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">Your entered number</span><span class="sh">'</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="sh">'</span><span class="s">is odd</span><span class="sh">'</span><span class="p">)</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output2a">Output</button></p>
-<div id="output2a" class="collapse">
-<iframe src="https://trinket.io/embed/python3/043125ffcd?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<h4 id="2b-to-check-whether-a-given-year-is-a-leap-year-or-not">2(b). To check whether a given year is a leap year or not.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code2b">Code</button></p>
-<div id="code2b" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output2a">Output</button></p> <div id="output2a" class="collapse"> <iframe src="https://trinket.io/embed/python3/043125ffcd?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <h4 id="2b-to-check-whether-a-given-year-is-a-leap-year-or-not">2(b). To check whether a given year is a leap year or not.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code2b">Code</button></p> <div id="code2b" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -335,8 +68,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 17
 18
 19
-</pre></td>
-<td class="code"><pre><span class="c1"># Program to check if the input year is a leap year or not
+</pre></td> <td class="code"><pre><span class="c1"># Program to check if the input year is a leap year or not
 </span>
 <span class="n">year</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">"</span><span class="s">Enter a year number of your choice: </span><span class="sh">"</span><span class="p">))</span>
 
@@ -355,22 +87,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
         <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="s">{} is a leap year</span><span class="sh">"</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">year</span><span class="p">))</span>
 <span class="k">else</span><span class="p">:</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="s">{} is not a leap year</span><span class="sh">"</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">year</span><span class="p">))</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output2b">Output</button></p>
-<div id="output2b" class="collapse">
-<iframe src="https://trinket.io/embed/python3/16db0d2ca0?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-<hr>
-
-<h4 id="3-to-find-the-real-roots-of-a-quadratic-equation">3. To find the real roots of a quadratic equation.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code3">Code</button></p>
-<div id="code3" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output2b">Output</button></p> <div id="output2b" class="collapse"> <iframe src="https://trinket.io/embed/python3/16db0d2ca0?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <hr> <h4 id="3-to-find-the-real-roots-of-a-quadratic-equation">3. To find the real roots of a quadratic equation.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code3">Code</button></p> <div id="code3" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -388,8 +105,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 15
 16
 17
-</pre></td>
-<td class="code"><pre><span class="c1"># Program to find roots of quadratic equation
+</pre></td> <td class="code"><pre><span class="c1"># Program to find roots of quadratic equation
 </span>
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">Consider the equation of the form ax^2+bx+c=0</span><span class="sh">'</span><span class="p">)</span>
 
@@ -406,22 +122,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
     <span class="n">r1</span> <span class="o">=</span> <span class="p">(</span><span class="o">-</span><span class="n">b</span><span class="o">+</span><span class="n">d</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">a</span><span class="p">)</span>
     <span class="n">r2</span> <span class="o">=</span> <span class="p">(</span><span class="o">-</span><span class="n">b</span><span class="o">-</span><span class="n">d</span><span class="p">)</span><span class="o">/</span><span class="p">(</span><span class="mi">2</span><span class="o">*</span><span class="n">a</span><span class="p">)</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">The real roots of given quadratic equation {}x^2 + {}x + {} =0 are {} and {}</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">a</span><span class="p">,</span><span class="n">b</span><span class="p">,</span><span class="n">c</span><span class="p">,</span><span class="n">r1</span><span class="p">,</span><span class="n">r2</span><span class="p">))</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output3">Output</button></p>
-<div id="output3" class="collapse">
-<iframe src="https://trinket.io/embed/python3/5a2c39d825?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-<hr>
-
-<h4 id="4-to-compute-n-factorial-of-a-given-non-negative-integer-n">4. To compute \(n!\) (factorial of a given non-negative integer \(n\)).</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code4">Code</button></p>
-<div id="code4" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output3">Output</button></p> <div id="output3" class="collapse"> <iframe src="https://trinket.io/embed/python3/5a2c39d825?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <hr> <h4 id="4-to-compute-n-factorial-of-a-given-non-negative-integer-n">4. To compute \(n!\) (factorial of a given non-negative integer \(n\)).</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code4">Code</button></p> <div id="code4" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -434,8 +135,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 10
 11
 12
-</pre></td>
-<td class="code"><pre><span class="c1"># Python program to compute n factorial
+</pre></td> <td class="code"><pre><span class="c1"># Python program to compute n factorial
 </span><span class="n">n</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Enter a non-negative integer: </span><span class="sh">'</span><span class="p">))</span>
 <span class="k">if</span> <span class="n">n</span><span class="o">&lt;</span><span class="mi">0</span><span class="p">:</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">Please enter a non-negative integer.</span><span class="sh">'</span><span class="p">)</span>
@@ -447,22 +147,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nf">range</span><span class="p">(</span><span class="n">n</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="o">-</span><span class="mi">1</span><span class="p">):</span>
         <span class="n">nfact</span> <span class="o">=</span> <span class="n">nfact</span> <span class="o">*</span> <span class="n">i</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">{}! = {}</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">n</span><span class="p">,</span><span class="n">nfact</span><span class="p">))</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output4">Output</button></p>
-<div id="output4" class="collapse">
-<iframe src="https://trinket.io/embed/python3/b780273ac5?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-<hr>
-
-<h4 id="5a-to-check-whether-a-given-number-is-prime-or-not">5(a). To check whether a given number is prime or not.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code5a">Code</button></p>
-<div id="code5a" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output4">Output</button></p> <div id="output4" class="collapse"> <iframe src="https://trinket.io/embed/python3/b780273ac5?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <hr> <h4 id="5a-to-check-whether-a-given-number-is-prime-or-not">5(a). To check whether a given number is prime or not.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code5a">Code</button></p> <div id="code5a" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -472,8 +157,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 7
 8
 9
-</pre></td>
-<td class="code"><pre><span class="c1"># Python program to check whether a number is prime or not
+</pre></td> <td class="code"><pre><span class="c1"># Python program to check whether a number is prime or not
 </span><span class="n">n</span><span class="o">=</span><span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Enter an integer n&gt;2: </span><span class="sh">'</span><span class="p">))</span>
 <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nf">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="nf">int</span><span class="p">((</span><span class="n">n</span><span class="o">**</span><span class="mf">0.5</span><span class="p">)</span><span class="o">+</span><span class="mi">1</span><span class="p">)):</span>
     <span class="k">if</span> <span class="n">n</span><span class="o">%</span><span class="n">i</span><span class="o">==</span><span class="mi">0</span><span class="p">:</span>
@@ -482,21 +166,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
         <span class="k">break</span>
 <span class="k">else</span><span class="p">:</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="s">The entered number {} is a prime number.</span><span class="sh">"</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">n</span><span class="p">))</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output5a">Output</button></p>
-<div id="output5a" class="collapse">
-<iframe src="https://trinket.io/embed/python3/e4b7cf318b?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<h4 id="5b-to-list-all-prime-numbers-within-a-given-range">5(b). To list all prime numbers within a given range.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code5b">Code</button></p>
-<div id="code5b" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output5a">Output</button></p> <div id="output5a" class="collapse"> <iframe src="https://trinket.io/embed/python3/e4b7cf318b?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <h4 id="5b-to-list-all-prime-numbers-within-a-given-range">5(b). To list all prime numbers within a given range.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code5b">Code</button></p> <div id="code5b" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -517,8 +187,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 18
 19
 20
-</pre></td>
-<td class="code"><pre><span class="c1"># Python program to list all the prime numbers in a given range
+</pre></td> <td class="code"><pre><span class="c1"># Python program to list all the prime numbers in a given range
 </span><span class="n">a</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Give the starting point a (&gt; 0) of the range: </span><span class="sh">'</span><span class="p">))</span>
 <span class="n">b</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Give the ending point b (&gt; a) of the range: </span><span class="sh">'</span><span class="p">))</span>
 <span class="k">if</span> <span class="n">b</span> <span class="o">&gt;</span> <span class="n">a</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
@@ -538,21 +207,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
             <span class="nf">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="sh">'</span><span class="s">, </span><span class="sh">'</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="s">Please enter a valid range.</span><span class="sh">"</span><span class="p">)</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output5b">Output</button></p>
-<div id="output5b" class="collapse">
-<iframe src="https://trinket.io/embed/python3/0a2837f270?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<h4 id="5c-to-factorize-a-given-number">5(c). To factorize a given number.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code5c">Code</button></p>
-<div id="code5c" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output5b">Output</button></p> <div id="output5b" class="collapse"> <iframe src="https://trinket.io/embed/python3/0a2837f270?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <h4 id="5c-to-factorize-a-given-number">5(c). To factorize a given number.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code5c">Code</button></p> <div id="code5c" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -570,8 +225,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 15
 16
 17
-</pre></td>
-<td class="code"><pre><span class="c1"># Program to factorize a given number
+</pre></td> <td class="code"><pre><span class="c1"># Program to factorize a given number
 </span><span class="n">n</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">"</span><span class="s">Enter the number (n &gt; 1) which you want to factorize: </span><span class="sh">"</span><span class="p">))</span>
 <span class="n">lst</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">]</span>
 <span class="c1">#lst.append(1)
@@ -588,21 +242,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 </span><span class="nf">print</span><span class="p">(</span><span class="sh">''</span><span class="p">)</span>
 <span class="k">if</span> <span class="n">n</span> <span class="o">==</span> <span class="nf">sum</span><span class="p">(</span><span class="n">lst</span><span class="p">)</span><span class="o">-</span><span class="n">n</span><span class="p">:</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">The number</span><span class="sh">'</span><span class="p">,</span><span class="n">n</span><span class="p">,</span><span class="sh">'</span><span class="s">is perfect</span><span class="sh">'</span><span class="p">)</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output5c">Output</button></p>
-<div id="output5c" class="collapse">
-<iframe src="https://trinket.io/embed/python3/20fc981595?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<h4 id="5d-to-print-the-nrm-th-prime">5(d). To print the \(n^{\rm th}\) prime.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code5d">Code</button></p>
-<div id="code5d" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output5c">Output</button></p> <div id="output5c" class="collapse"> <iframe src="https://trinket.io/embed/python3/20fc981595?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <h4 id="5d-to-print-the-nrm-th-prime">5(d). To print the \(n^{\rm th}\) prime.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code5d">Code</button></p> <div id="code5d" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -616,8 +256,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 11
 12
 13
-</pre></td>
-<td class="code"><pre><span class="c1"># Program to compute the nth prime number
+</pre></td> <td class="code"><pre><span class="c1"># Program to compute the nth prime number
 </span>
 <span class="n">n</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Enter the value of n to compute the nth prime number: </span><span class="sh">'</span><span class="p">))</span>
 <span class="n">c</span> <span class="o">=</span> <span class="mi">2</span>
@@ -630,23 +269,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
         <span class="n">c</span> <span class="o">=</span> <span class="n">c</span> <span class="o">+</span> <span class="mi">1</span>
     <span class="n">x</span> <span class="o">=</span> <span class="n">x</span> <span class="o">+</span> <span class="mi">2</span>
 <span class="nf">print</span><span class="p">(</span><span class="n">n</span><span class="p">,</span><span class="sh">"</span><span class="s">th prime number is </span><span class="sh">"</span><span class="p">,</span><span class="n">x</span><span class="o">-</span><span class="mi">2</span><span class="p">)</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output5d">Output</button></p>
-<div id="output5d" class="collapse">
-<iframe src="https://trinket.io/embed/python3/2d558dbf89?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<hr>
-
-<h4 id="6-manipulation-of-numbers-to-check-whether-a-given-number-is-perfect-or-not-to-check-whether-a-given-number-is-palindrome-or-not-to-compute-the-sum-of-digits-of-a-given-number-to-compute-the-sum-of-squares-of-the-digits-to-print-a-given-number-in-reverse-order-of-its-digits">6. Manipulation of numbers: to check whether a given number is perfect or not, to check whether a given number is palindrome or not, to compute the sum of digits of a given number, to compute the sum of squares of the digits, to print a given number in reverse order of its digits.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code6">Code</button></p>
-<div id="code6" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output5d">Output</button></p> <div id="output5d" class="collapse"> <iframe src="https://trinket.io/embed/python3/2d558dbf89?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <hr> <h4 id="6-manipulation-of-numbers-to-check-whether-a-given-number-is-perfect-or-not-to-check-whether-a-given-number-is-palindrome-or-not-to-compute-the-sum-of-digits-of-a-given-number-to-compute-the-sum-of-squares-of-the-digits-to-print-a-given-number-in-reverse-order-of-its-digits">6. Manipulation of numbers: to check whether a given number is perfect or not, to check whether a given number is palindrome or not, to compute the sum of digits of a given number, to compute the sum of squares of the digits, to print a given number in reverse order of its digits.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code6">Code</button></p> <div id="code6" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -683,8 +306,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 34
 35
 36
-</pre></td>
-<td class="code"><pre><span class="c1"># Program to do various manipulation of numbers
+</pre></td> <td class="code"><pre><span class="c1"># Program to do various manipulation of numbers
 # We check number is perfect or not, palindrome or not, compute sum of digits, sum of squares of digits and reverse the number
 </span>
 <span class="n">n</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Enter the number: </span><span class="sh">'</span><span class="p">))</span>
@@ -720,23 +342,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">The sum of digits of {} is {}</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">n</span><span class="p">,</span><span class="nb">sum</span><span class="p">))</span>
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">The sum of the squares of digits of {} is {}</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">n</span><span class="p">,</span><span class="n">sumsq</span><span class="p">))</span>
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">The entered number {} in the reverse order of its digits is {}</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">n</span><span class="p">,</span><span class="n">rev</span><span class="p">))</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output6">Output</button></p>
-<div id="output6" class="collapse">
-<iframe src="https://trinket.io/embed/python3/29ff262e01?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<hr>
-
-<h4 id="7a-to-compute-gcd-and-lcm-of-two-numbers">7(a). To compute GCD and LCM of two numbers.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code7a">Code</button></p>
-<div id="code7a" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output6">Output</button></p> <div id="output6" class="collapse"> <iframe src="https://trinket.io/embed/python3/29ff262e01?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <hr> <h4 id="7a-to-compute-gcd-and-lcm-of-two-numbers">7(a). To compute GCD and LCM of two numbers.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code7a">Code</button></p> <div id="code7a" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -763,8 +369,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 24
 25
 26
-</pre></td>
-<td class="code"><pre><span class="c1"># Program to find gcd and lcm of two numbers
+</pre></td> <td class="code"><pre><span class="c1"># Program to find gcd and lcm of two numbers
 </span><span class="n">a</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Enter first positive integer a: </span><span class="sh">'</span><span class="p">))</span>
 <span class="n">b</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Enter second positive integer b: </span><span class="sh">'</span><span class="p">))</span>
 
@@ -790,21 +395,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">LCM of {} and {} is {} (using y1)</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">a</span><span class="p">,</span><span class="n">b</span><span class="p">,</span><span class="nf">int</span><span class="p">(</span><span class="n">a</span><span class="o">*</span><span class="n">b</span><span class="o">/</span><span class="n">gc</span><span class="p">)))</span>
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">LCM of {} and {} is {} (using i)</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">a</span><span class="p">,</span><span class="n">b</span><span class="p">,</span><span class="nf">int</span><span class="p">(</span><span class="n">a</span><span class="o">*</span><span class="n">b</span><span class="o">/</span><span class="n">i</span><span class="p">)))</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output7a">Output</button></p>
-<div id="output7a" class="collapse">
-<iframe src="https://trinket.io/embed/python3/37911d82b9?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<h4 id="7b-to-evaluate-the-function-phin-for-a-given-positive-integer-n">7(b). To evaluate the function \(\phi(n)\) for a given positive integer \(n\).</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code7b">Code</button></p>
-<div id="code7b" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output7a">Output</button></p> <div id="output7a" class="collapse"> <iframe src="https://trinket.io/embed/python3/37911d82b9?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <h4 id="7b-to-evaluate-the-function-phin-for-a-given-positive-integer-n">7(b). To evaluate the function \(\phi(n)\) for a given positive integer \(n\).</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code7b">Code</button></p> <div id="code7b" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -824,8 +415,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 17
 18
 19
-</pre></td>
-<td class="code"><pre><span class="c1"># Python Program to compute Euler's phi function for n &gt;= 2
+</pre></td> <td class="code"><pre><span class="c1"># Python Program to compute Euler's phi function for n &gt;= 2
 </span>
 <span class="n">g</span><span class="o">=</span><span class="mi">1</span>
 <span class="k">def</span> <span class="nf">gcd</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">):</span>
@@ -844,21 +434,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
     <span class="k">if</span> <span class="n">g</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
         <span class="n">c</span> <span class="o">=</span> <span class="n">c</span> <span class="o">+</span> <span class="mi">1</span>
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">Euler</span><span class="se">\'</span><span class="s">s function of {} is {}</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">n</span><span class="p">,</span><span class="n">c</span><span class="p">))</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output7b">Output</button></p>
-<div id="output7b" class="collapse">
-<iframe src="https://trinket.io/embed/python3/dede9fabce?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<h4 id="7c-to-evaluate-the-möbius-function-mun-for-a-given-positive-integer-n">7(c). To evaluate the Möbius function \(\mu(n)\) for a given positive integer \(n\).</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code7c">Code</button></p>
-<div id="code7c" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output7b">Output</button></p> <div id="output7b" class="collapse"> <iframe src="https://trinket.io/embed/python3/dede9fabce?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <h4 id="7c-to-evaluate-the-möbius-function-mun-for-a-given-positive-integer-n">7(c). To evaluate the Möbius function \(\mu(n)\) for a given positive integer \(n\).</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code7c">Code</button></p> <div id="code7c" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -882,8 +458,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 21
 22
 23
-</pre></td>
-<td class="code"><pre><span class="c1"># Python Program to compute the mobius function mu(n)
+</pre></td> <td class="code"><pre><span class="c1"># Python Program to compute the mobius function mu(n)
 </span><span class="n">n</span> <span class="o">=</span> <span class="nf">int</span><span class="p">(</span><span class="nf">input</span><span class="p">(</span><span class="sh">'</span><span class="s">Enter the value of n: </span><span class="sh">'</span><span class="p">))</span>
 <span class="n">u</span><span class="o">=</span><span class="mi">1</span>
 <span class="k">def</span> <span class="nf">is_prime</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
@@ -906,22 +481,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
             <span class="k">else</span><span class="p">:</span>
                 <span class="n">u</span> <span class="o">=</span> <span class="n">u</span><span class="o">*</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
     <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">Mobius function u({})={}</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">n</span><span class="p">,</span><span class="n">u</span><span class="p">))</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output7c">Output</button></p>
-<div id="output7c" class="collapse">
-<iframe src="https://trinket.io/embed/python3/5b291fb708?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-<hr>
-
-<h4 id="8a-to-generate-fibonacci-sequence">8(a). To generate Fibonacci sequence.</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code8a">Code</button></p>
-<div id="code8a" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output7c">Output</button></p> <div id="output7c" class="collapse"> <iframe src="https://trinket.io/embed/python3/5b291fb708?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <hr> <h4 id="8a-to-generate-fibonacci-sequence">8(a). To generate Fibonacci sequence.</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code8a">Code</button></p> <div id="code8a" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -945,8 +505,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 21
 22
 23
-</pre></td>
-<td class="code"><pre><span class="c1"># Python program to compute n terms of fibonacci sequence
+</pre></td> <td class="code"><pre><span class="c1"># Python program to compute n terms of fibonacci sequence
 </span>
 <span class="k">def</span> <span class="nf">fibo</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
     <span class="k">if</span> <span class="n">x</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
@@ -969,21 +528,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 <span class="k">while</span> <span class="nf">fibo</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="o">&lt;=</span> <span class="n">n</span><span class="p">:</span>  <span class="c1"># To print fibonacci numbers upto n
 </span>    <span class="nf">print</span><span class="p">(</span><span class="nf">fibo</span><span class="p">(</span><span class="n">i</span><span class="p">))</span>
     <span class="n">i</span> <span class="o">=</span> <span class="n">i</span> <span class="o">+</span> <span class="mi">1</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output8a">Output</button></p>
-<div id="output8a" class="collapse">
-<iframe src="https://trinket.io/embed/python3/b844ffd7ea?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-
-<h4 id="8b-to-compute-the-sum-of-the-series-and-hence-evaluate-ex-sinx-cosx-tanx-sinhx-coshx-terminate-the-program-after-n-terms-of-the-series-or-terminate-the-program-at-the-desired-level-of-accuracy">8(b). To compute the sum of the series and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\), \(\cosh(x)\) (terminate the program after n terms of the series or terminate the program at the desired level of accuracy).</h4>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code8b">Code</button></p>
-<div id="code8b" class="collapse">
-
-
-<figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output8a">Output</button></p> <div id="output8a" class="collapse"> <iframe src="https://trinket.io/embed/python3/b844ffd7ea?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <h4 id="8b-to-compute-the-sum-of-the-series-and-hence-evaluate-ex-sinx-cosx-tanx-sinhx-coshx-terminate-the-program-after-n-terms-of-the-series-or-terminate-the-program-at-the-desired-level-of-accuracy">8(b). To compute the sum of the series and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\), \(\cosh(x)\) (terminate the program after n terms of the series or terminate the program at the desired level of accuracy).</h4> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#code8b">Code</button></p> <div id="code8b" class="collapse"> <figure class="highlight"><pre><code class="language-python" data-lang="python"><table class="rouge-table"><tbody><tr>
 <td class="gutter gl"><pre class="lineno">1
 2
 3
@@ -1035,8 +580,7 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 49
 50
 51
-</pre></td>
-<td class="code"><pre><span class="c1"># Python program to compute the sum of the series e^x, sin x, cos x, sinh x and cosh x upto n terms
+</pre></td> <td class="code"><pre><span class="c1"># Python program to compute the sum of the series e^x, sin x, cos x, sinh x and cosh x upto n terms
 </span>
 <span class="kn">import</span> <span class="n">math</span>
 
@@ -1087,163 +631,8 @@ and hence evaluate \(e^x\), \(\sin(x)\), \(\cos(x)\), \(\tan(x)\), \(\sinh(x)\),
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">The computed value of cosh({}) upto {} terms is {}.</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">n</span><span class="p">,(</span><span class="nf">expo</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">+</span><span class="nf">expo</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="o">*</span><span class="n">x</span><span class="p">))</span><span class="o">/</span><span class="mi">2</span><span class="p">))</span>
 <span class="nf">print</span><span class="p">(</span><span class="sh">'</span><span class="s">The actual value of cosh({}) using math module is {}.</span><span class="sh">'</span><span class="p">.</span><span class="nf">format</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="n">math</span><span class="p">.</span><span class="nf">cosh</span><span class="p">(</span><span class="n">x</span><span class="p">)))</span>
 <span class="nf">print</span><span class="p">(</span><span class="sh">''</span><span class="p">)</span>
-</pre></td>
-</tr></tbody></table></code></pre></figure>
-
-</div>
-<p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output8b">Output</button></p>
-<div id="output8b" class="collapse">
-<iframe src="https://trinket.io/embed/python3/5e56d21d03?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe>
-</div>
-<hr>
-
-<h2 id="lecture-notes">Lecture Notes</h2>
-<p>Download the PDF file of lecture notes <a href="/assets/pdf/PS03EMTH32.pdf" target="_blank" class="float-none"><i class="fas fa-file-pdf" style="font-size:24px;color:red"></i></a></p>
-
-<iframe width="100%" height="800" src="/assets/pdf/PS03EMTH32.pdf">
-
-<!-- <object data="https://jaygmehta.com/assets/pdf/PS03EMTH32.pdf" type="application/pdf" width="100%" height="800">
-    <embed src="https://jaygmehta.com/assets/pdf/PS03EMTH32.pdf">
-        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://jaygmehta.com/assets/pdf/PS03EMTH32.pdf">Download PDF</a>.</p>
-    </embed>
-</object> -->
-</iframe>
-
-          </div>
-        </article>
-      
-    </div>
-
-    <!-- Footer -->    <footer class="sticky-bottom mt-5">
-      <div class="container">
-        © Copyright 2026 Jay  Mehta. <br> Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme.<br>
-Last updated: December 25, 2026.
-      </div>
-    </footer>
-
-    <!-- JavaScripts -->
-    <!-- jQuery -->
-  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
-
-    <!-- Bootsrap & MDB scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js" integrity="sha256-fgLAgv7fyCGopR/gBNq2iW3ZKIdqIcyshnUULC4vex8=" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
-
-    <!-- Masonry & imagesLoaded -->
-  <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@4/imagesloaded.pkgd.min.js"></script>
-  <script defer src="/assets/js/masonry.js" type="text/javascript"></script>
-    
-  <!-- Medium Zoom JS -->
-  <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.0.8/dist/medium-zoom.min.js" integrity="sha256-7PhEpEWEW0XXQ0k6kQrPKwuoIomz8R8IYyuU1Qew4P8=" crossorigin="anonymous"></script>
-  <script defer src="/assets/js/zoom.js"></script>
-
-  <!-- Bootstrap Table -->
-  <script defer src="https://unpkg.com/bootstrap-table@1.21.4/dist/bootstrap-table.min.js"></script>
-
-  <!-- Load Common JS -->
-  <script src="/assets/js/no_defer.js"></script>
-  <script defer src="/assets/js/common.js"></script>
-  <script defer src="/assets/js/copy_code.js" type="text/javascript"></script>
-
-    
-  <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
-  <script async src="https://badge.dimensions.ai/badge.js"></script>
-
-    <!-- MathJax -->
-  <script type="text/javascript">
-    window.MathJax = {
-      tex: {
-          inlineMath: [
-            ['$', '$'],
-            ['\\(', '\\)']
-          ],
-        tags: 'ams'
-      }
-    };
-  </script>
-  <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.0/es5/tex-mml-chtml.js"></script>
-  <!--  -->
-
-    
-    
-
-<!-- Scrolling Progress Bar -->
-<script type="text/javascript">
-  /*
-   * This JavaScript code has been adapted from the article 
-   * https://css-tricks.com/reading-position-indicator/ authored by Pankaj Parashar, 
-   * published on the website https://css-tricks.com on the 7th of May, 2014.
-   * Couple of changes were made to the original code to make it compatible 
-   * with the `al-foio` theme.
-   */
-  const progressBar = $("#progress");
-  /*
-   * We set up the bar after all elements are done loading.
-   * In some cases, if the images in the page are larger than the intended
-   * size they'll have on the page, they'll be resized via CSS to accomodate
-   * the desired size. This mistake, however, breaks the computations as the
-   * scroll size is computed as soon as the elements finish loading.
-   * To account for this, a minimal delay was introduced before computing the
-   * values.
-   */
-  window.onload = function () {
-    setTimeout(progressBarSetup, 50);
+</pre></td> </tr></tbody></table></code></pre></figure> </div> <p><button type="button" class="bibtex" data-toggle="collapse" data-target="#output8b">Output</button></p> <div id="output8b" class="collapse"> <iframe src="https://trinket.io/embed/python3/5e56d21d03?outputOnly=true" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen=""></iframe> </div> <hr> <h2 id="lecture-notes">Lecture Notes</h2> <p>Download the PDF file of lecture notes <a href="/assets/pdf/PS03EMTH32.pdf" target="_blank" class="float-none"><i class="fas fa-file-pdf" style="font-size:24px;color:red"></i></a></p> <iframe width="100%" height="800" src="/assets/pdf/PS03EMTH32.pdf"> </iframe> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Jay Mehta. <br> Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme.<br> Last updated: December 28, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: true
   };
-  /*
-   * We set up the bar according to the browser.
-   * If the browser supports the progress element we use that.
-   * Otherwise, we resize the bar thru CSS styling
-   */
-  function progressBarSetup() {
-    if ("max" in document.createElement("progress")) {
-      initializeProgressElement();
-      $(document).on("scroll", function() {
-        progressBar.attr({ value: getCurrentScrollPosition() });
-      });
-      $(window).on("resize", initializeProgressElement);
-    } else {
-      resizeProgressBar();
-      $(document).on("scroll", resizeProgressBar);
-      $(window).on("resize", resizeProgressBar);
-    }
-  }
-  /*
-   * The vertical scroll position is the same as the number of pixels that
-   * are hidden from view above the scrollable area. Thus, a value > 0 is
-   * how much the user has scrolled from the top
-   */
-  function getCurrentScrollPosition() {
-    return $(window).scrollTop();
-  }
-
-  function initializeProgressElement() {
-    let navbarHeight = $("#navbar").outerHeight(true);
-    $("body").css({ "padding-top": navbarHeight });
-    $("progress-container").css({ "padding-top": navbarHeight });
-    progressBar.css({ top: navbarHeight });
-    progressBar.attr({
-      max: getDistanceToScroll(),
-      value: getCurrentScrollPosition(),
-    });
-  }
-  /*
-   * The offset between the html document height and the browser viewport
-   * height will be greater than zero if vertical scroll is possible.
-   * This is the distance the user can scroll
-   */
-  function getDistanceToScroll() {
-    return $(document).height() - $(window).height();
-  }
-
-  function resizeProgressBar() {
-    progressBar.css({ width: getWidthPercentage() + "%" });
-  }
-  // The scroll ratio equals the percentage to resize the bar
-  function getWidthPercentage() {
-    return (getCurrentScrollPosition() / getDistanceToScroll()) * 100;
-  }
-</script>
-
-  </body>
-</html>
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script src="/assets/js/bootstrap-compat.js?v=b5579a3408e7c44d505c6a9755578409"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=83e26949793f80613d9d55fce99c607f" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> </body> </html>

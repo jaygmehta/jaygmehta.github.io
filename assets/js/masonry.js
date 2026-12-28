@@ -1,12 +1,1 @@
-$(document).ready(function() {
-  // Init Masonry
-  var $grid = $('.grid').masonry({
-    gutter: 10,
-    horizontalOrder: true,
-    itemSelector: '.grid-item',
-  });
-  // Layout Masonry after each image loads
-  $grid.imagesLoaded().progress( function() {
-    $grid.masonry('layout');
-  });
-});
+document.addEventListener("DOMContentLoaded",()=>{const o=document.querySelectorAll(".grid");o.length&&"function"==typeof window.Masonry&&o.forEach(o=>{const e=new window.Masonry(o,{gutter:10,horizontalOrder:!0,itemSelector:".grid-item"});if("function"==typeof window.imagesLoaded){const n=window.imagesLoaded(o);if(n&&"function"==typeof n.on)return void n.on("progress",()=>e.layout())}e.layout()})});

@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "distributeButtonLabel": "Jaota ühtlaselt",
-    "distributeButtonWarning": "Kõigi vahemike väärtused muudetakse. Kas tahad jätkata?",
-    "rangeOutOfSequenceWarning": "Punktisummade vahemikud järjestusest väljas"
-  }
-}
+{"libraryStrings":{"distributeButtonLabel":"Jaota ühtlaselt","distributeButtonWarning":"Kõigi vahemike väärtused muudetakse. Kas tahad jätkata?","rangeOutOfSequenceWarning":"Punktisummade vahemikud järjestusest väljas"}}

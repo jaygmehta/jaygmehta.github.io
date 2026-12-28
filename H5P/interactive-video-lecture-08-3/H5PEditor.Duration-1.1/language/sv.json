@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "exceedsMin": "\":property\" överskrider minimivärde :min.",
-    "fromBiggerThanTo": "\"Från\" måste vara tidigare än \"Till\".",
-    "invalidTime": "\":property\" innehåller ett ogiltigt tidsformat."
-  }
-}
+{"libraryStrings":{"exceedsMin":"\":property\" överskrider minimivärde :min.","fromBiggerThanTo":"\"Från\" måste vara tidigare än \"Till\".","invalidTime":"\":property\" innehåller ett ogiltigt tidsformat."}}

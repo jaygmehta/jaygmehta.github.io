@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "fromBiggerThanTo": "\"No\" jābūt pirms \"Līdz\".",
-    "exceedsMin": "\":property\" pārsniedz minimālo vērtību :min.",
-    "invalidTime": "\":property\" satur nederīgu laika formātu."
-  }
-}
+{"libraryStrings":{"fromBiggerThanTo":"\"No\" jābūt pirms \"Līdz\".","exceedsMin":"\":property\" pārsniedz minimālo vērtību :min.","invalidTime":"\":property\" satur nederīgu laika formātu."}}

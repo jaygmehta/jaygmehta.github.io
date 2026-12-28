@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "exceedsMin": "\":property\" viršija minimalią :min reikšmę.",
-    "fromBiggerThanTo": "„Nuo“ turi būti ankstesnė nei „Iki“.",
-    "invalidTime": "„:property“ yra netinkamas laiko formatas."
-  }
-}
+{"libraryStrings":{"exceedsMin":"\":property\" viršija minimalią :min reikšmę.","fromBiggerThanTo":"„Nuo“ turi būti ankstesnė nei „Iki“.","invalidTime":"„:property“ yra netinkamas laiko formatas."}}

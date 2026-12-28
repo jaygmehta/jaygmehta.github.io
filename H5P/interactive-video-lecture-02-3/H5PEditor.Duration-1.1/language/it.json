@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "exceedsMin": "\":property\" supera il valore minimo di:min",
-    "fromBiggerThanTo": "\"Da\" deve precedere \"A\"",
-    "invalidTime": "\":property\" contiene un formato orario non valido"
-  }
-}
+{"libraryStrings":{"exceedsMin":"\":property\" supera il valore minimo di:min","fromBiggerThanTo":"\"Da\" deve precedere \"A\"","invalidTime":"\":property\" contiene un formato orario non valido"}}

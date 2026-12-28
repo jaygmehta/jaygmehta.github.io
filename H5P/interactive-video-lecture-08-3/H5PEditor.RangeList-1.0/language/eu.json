@@ -1,7 +1,1 @@
-{
-  "libraryStrings": {
-    "distributeButtonLabel": "Banatu uniformeki",
-    "distributeButtonWarning": "Balioak tarte guztietan aldatuko dira. Ekin nahi diozu?",
-    "rangeOutOfSequenceWarning": "Puntuazio tarteak sekuentziaz kanpo daude"
-  }
-}
+{"libraryStrings":{"distributeButtonLabel":"Banatu uniformeki","distributeButtonWarning":"Balioak tarte guztietan aldatuko dira. Ekin nahi diozu?","rangeOutOfSequenceWarning":"Puntuazio tarteak sekuentziaz kanpo daude"}}
