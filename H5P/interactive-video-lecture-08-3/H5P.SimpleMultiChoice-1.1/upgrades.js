@@ -1,1 +1,0 @@
-var H5PUpgrades=H5PUpgrades||{};H5PUpgrades["H5P.SimpleMultiChoice"]=(H5P.jQuery,{1:{1:function(e,a){if(e&&e.alternatives)for(var t=0;t<e.alternatives.length;t++)e.alternatives[t]={text:e.alternatives[t],feedback:{chosenFeedback:"",notChosenFeedback:""}};a(null,e)}}});

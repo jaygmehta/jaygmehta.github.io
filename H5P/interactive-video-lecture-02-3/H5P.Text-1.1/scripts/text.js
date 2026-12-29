@@ -1,1 +1,0 @@
-var H5P=H5P||{};H5P.Text=function(t){this.text=void 0===t.text?"<em>New text</em>":t.text},H5P.Text.prototype.attach=function(t){t.addClass("h5p-text").html(this.text)};

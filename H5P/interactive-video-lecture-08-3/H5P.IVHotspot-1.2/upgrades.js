@@ -1,1 +1,0 @@
-var H5PUpgrades=H5PUpgrades||{};H5PUpgrades["H5P.IVHotspot"]=(H5P.jQuery,{1:{2:function(t,e){t.texts&&t.texts.length&&(t.texts={ariaLabel:t.texts,showTitle:!1}),e(null,t)}}});

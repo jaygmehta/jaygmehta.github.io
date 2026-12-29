@@ -1,1 +1,0 @@
-var H5PEditor=H5PEditor||{},H5PPresave=H5PPresave||{};H5PPresave["H5P.DragText"]=function(e,t){function r(){return a.checkNestedRequirements(e,"content.textField")}var a=H5PEditor.Presave,P=0;if(r()){var i=/\*.*?\*/g;P=e.textField.match(i||[]).length}a.validateScore(P),t({maxScore:P})};

@@ -1,3 +1,0 @@
-var H5PUpgrades=H5PUpgrades||{};H5PUpgrades["H5P.Audio"]={1:{3:function(e,i,r){
-// Use new copyright information if available. Fallback to old.
-var a;if(e.files&&e.files.length>0&&void 0!==e.files[0]?a=e.files[0].copyright:e&&void 0!==e.copyright&&(a=e.copyright),a){var o=[];a.year&&(o=a.year.replace(" ","").replace("--","-").split("-"));var t=o.length>0?new Date(o[0]).getFullYear():void 0,l=o.length>0?new Date(o[1]).getFullYear():void 0,s={title:a.title,authors:a.author?[{name:a.author,role:"Author"}]:void 0,source:a.source,yearFrom:isNaN(t)?void 0:t,yearTo:isNaN(l)?void 0:l,license:a.license,licenseVersion:a.version};(r=r||{}).metadata=s,e.files.forEach(function(e){delete e.copyright})}i(null,e,r)}}};

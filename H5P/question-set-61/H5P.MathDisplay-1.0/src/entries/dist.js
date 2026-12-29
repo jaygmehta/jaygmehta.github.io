@@ -1,1 +1,0 @@
-require("../scripts/config"),H5P=H5P||{},H5P.MathDisplay=require("../scripts/mathdisplay").default;

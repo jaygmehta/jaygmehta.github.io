@@ -1,1 +1,0 @@
-var H5PPresave=H5PPresave||{};H5PPresave["H5P.TrueFalse"]=function(e,n){function r(){return!t.checkNestedRequirements(e,"content.question")||""===e.question.trim()}var t=H5PEditor.Presave;if(r())throw new t.exceptions.InvalidContentSemanticsException("Invalid True/False Error");n({maxScore:1})};

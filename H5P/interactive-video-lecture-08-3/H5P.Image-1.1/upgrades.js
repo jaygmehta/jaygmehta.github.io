@@ -1,3 +1,0 @@
-var H5PUpgrades=H5PUpgrades||{};H5PUpgrades["H5P.Image"]={1:{1:function(e,r,i){
-// Use new copyright information if available. Fallback to old.
-var a;if(e.file&&void 0!==e.file.copyright?a=e.file.copyright:e&&void 0!==e.copyright&&(a=e.copyright),a){var t=[];a.year&&(t=a.year.replace(" ","").replace("--","-").split("-"));var o=t.length>0?new Date(t[0]).getFullYear():void 0,l=t.length>0?new Date(t[1]).getFullYear():void 0,c={title:a.title,authors:a.author?[{name:a.author,role:"Author"}]:void 0,source:a.source,yearFrom:isNaN(o)?void 0:o,yearTo:isNaN(l)?void 0:l,license:a.license,licenseVersion:a.version};(i=i||{}).metadata=c,e.file&&delete e.file.copyright,delete e.copyright}r(null,e,i)}}};

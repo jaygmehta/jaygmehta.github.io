@@ -1,1 +1,0 @@
-var H5PUpgrades=H5PUpgrades||{};H5PUpgrades["H5P.Link"]={1:{1:function(t,r){var e,l=["http://","https://","/"],n=t.url||"";l.forEach(function(t){n.substr(0,t.length)===t&&(e=t,n=n.substr(t.length))}),t.linkWidget={url:n},t.linkWidget.protocol=e||"other",delete t.url,r(null,t)}}};
