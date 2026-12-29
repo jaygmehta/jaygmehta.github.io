@@ -17,7 +17,7 @@ giscus_comments: false #true
   data-width="100%"
   data-pagination="true"
   data-search="true"
-  data-toggle="table"
+  data-table="true"
   data-url="{{ '/assets/json/talks-lectures.json' | relative_url }}"
 >
   <thead>
@@ -32,7 +32,7 @@ giscus_comments: false #true
   </thead>
 </table>
 
-<!-- <table id="talks-lectures" data-toggle="table" data-url="{{ '/assets/json/talks-lectures.json' | relative_url }}" width="500">
+<!-- <table id="talks-lectures" data-table="true" data-url="{{ '/assets/json/talks-lectures.json' | relative_url }}" width="500">
   <thead>
     <tr>
       <th data-field="date">Date</th>

@@ -8,6 +8,8 @@
 <script src="{{ '/assets/js/nav-toggle.js' | relative_url | bust_file_cache }}"></script>
 {% if site.al_folio.compat.bootstrap.enabled %}
   <script src="{{ '/assets/js/bootstrap-compat.js' | relative_url | bust_file_cache }}"></script>
+{% else %}
+  <script src="{{ '/assets/js/course-toggles.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}
 
 {% if site.enable_masonry %}
@@ -67,6 +69,11 @@
   ></script>
 {% endif %}
 {% if page.pretty_table and site.al_folio.compat.bootstrap.enabled != true %}
+  <script>
+    document.querySelectorAll('table[data-table="true"]').forEach((table) => {
+      table.setAttribute("data-toggle", "table");
+    });
+  </script>
   <script defer src="{{ '/assets/js/table-engine.js' | relative_url | bust_file_cache }}" type="text/javascript"></script>
 {% endif %}
 

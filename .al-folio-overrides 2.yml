@@ -1,0 +1,59 @@
+---
+version: 1
+overrides:
+  _includes/projects.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _includes/projects.liquid
+    upstream_sha256: b824fbc63e1fe9cda6280f482ec51db4e6fcbfbbf4e27f55e728664dab9d4f6e
+    local_sha256: 7d3e04be4af5bc02e3b638dae65e6929909a5af8f7444ed03205b5ca49cbf5f8
+    acknowledged_at: '2026-12-28'
+  _includes/scripts.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _includes/scripts.liquid
+    upstream_sha256: dbb92b179ff48952669a752a88053ed3981b3613393dd45d26291324253e661f
+    local_sha256: a87a1d8236c80a2047391d76196bf43f81a845c8db5bd651385d9912d76b698d
+    acknowledged_at: '2026-12-28'
+  _layouts/bib.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _layouts/bib.liquid
+    upstream_sha256: f3c547969ef76219ca1eb21df09dce5a3daf32a1f491b1586f68e3213fa35f53
+    local_sha256: a9c58c21cf76220b92ed5cb036c2a985d3e933b2ad8b8a6f41b0eae5d25eaf49
+    acknowledged_at: '2026-12-28'
+  _layouts/cv.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _layouts/cv.liquid
+    upstream_sha256: c586e8051e785b492a0f4452c4e06798d47a8c363d29487e48de4fcd9851700e
+    local_sha256: c586e8051e785b492a0f4452c4e06798d47a8c363d29487e48de4fcd9851700e
+    acknowledged_at: '2026-12-28'
+  _sass/_components.scss:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _sass/_components.scss
+    upstream_sha256: '088665537c10a0f1b996891a3a24de9e8052e0a6b01efef637288781dce8d453'
+    local_sha256: eee0ec9910e25a005d8d0b2305867cf76216eaba95cef1a7362d26b9598e93f4
+    acknowledged_at: '2026-12-28'
+  _sass/_navbar.scss:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _sass/_navbar.scss
+    upstream_sha256: fa546433c752f6df0ce69ba686d699e1967c671435440f1c96337889e9937f62
+    local_sha256: d6c175eb2d236e325666748b6e7b7cfc687e300ee966e54190dff3bf723886a3
+    acknowledged_at: '2026-12-28'
+  _sass/_publications.scss:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _sass/_publications.scss
+    upstream_sha256: 9428fe340164ef3eb417b31e9858194ada02a4e5afe35da1cd980545bf2452df
+    local_sha256: d4fa0819b3b5bc66cc009ed3efb77c8258a5eea58137d9648e2b2e4dcc842929
+    acknowledged_at: '2026-12-28'
+  assets/js/masonry.js:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: assets/js/masonry.js
+    upstream_sha256: 901f7b06ecf2812c553a07750fbcc0124656f85f3a6d367c1e723f63f4d7233a
+    local_sha256: b05cbcf49a19b3e50a0ce8349dd1e834d9aea3c054a3686fdb9de724bde9754d
+    acknowledged_at: '2026-12-28'

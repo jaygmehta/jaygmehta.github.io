@@ -88,7 +88,7 @@ toc:
         .riHide {
   display: none;
 }
-.ri-alert-success {
+.ri-success {
   position: relative;
   padding: .75rem 1.25rem;
   margin: 1rem;
@@ -98,7 +98,7 @@ toc:
   background-color: #d4edda;
   border-color: #c3e6cb;
 }
-.ri-alert-danger {
+.ri-danger {
    position: relative;
   padding: .75rem 1.25rem;
   margin: 1rem;
@@ -147,10 +147,10 @@ Which of the following statements is true?</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjuly2025()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjuly2025Correct" class="riHide ri-alert-success">
+  <div id="rjuly2025Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjuly2025Incorrect" class="riHide ri-alert-danger">
+  <div id="rjuly2025Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -204,10 +204,10 @@ converges.</label>
   </div>
   <hr />
   <button type='button' onclick='displayAnswermar2025()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rmar2025Correct" class="riHide ri-alert-success">
+  <div id="rmar2025Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rmar2025Incorrect" class="riHide ri-alert-danger">
+  <div id="rmar2025Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -248,10 +248,10 @@ $1^{37}+2^{37}+3^{37}+\cdots + 88^{37}$ in $\mathbb Z/89\mathbb Z$?</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2023()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2023Correct" class="riHide ri-alert-success">
+  <div id="rdec2023Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2023Incorrect" class="riHide ri-alert-danger">
+  <div id="rdec2023Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -293,10 +293,10 @@ the following statements are true.</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2023c()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2023cCorrect" class="riHide ri-alert-success">
+  <div id="rdec2023cCorrect" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2023cIncorrect" class="riHide ri-alert-danger">
+  <div id="rdec2023cIncorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -336,10 +336,10 @@ the following statements are true.</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswersep2022Q84()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rsep2022Q84Correct" class="riHide ri-alert-success">
+  <div id="rsep2022Q84Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rsep2022Q84Incorrect" class="riHide ri-alert-danger">
+  <div id="rsep2022Q84Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -381,10 +381,10 @@ Which of the following statements are true?</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswersep2022Q83()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rsep2022Q83Correct" class="riHide ri-alert-success">
+  <div id="rsep2022Q83Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rsep2022Q83Incorrect" class="riHide ri-alert-danger">
+  <div id="rsep2022Q83Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -424,10 +424,10 @@ Which of the following statements are true?</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerfeb2022Q85()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rfeb2022Q85Correct" class="riHide ri-alert-success">
+  <div id="rfeb2022Q85Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rfeb2022Q85Incorrect" class="riHide ri-alert-danger">
+  <div id="rfeb2022Q85Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -467,10 +467,10 @@ Which of the following statements are true?</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerfeb2022Q84()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rfeb2022Q84Correct" class="riHide ri-alert-success">
+  <div id="rfeb2022Q84Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rfeb2022Q84Incorrect" class="riHide ri-alert-danger">
+  <div id="rfeb2022Q84Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -509,10 +509,10 @@ Which of the following statements are true?</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerfeb2022Q83()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rfeb2022Q83Correct" class="riHide ri-alert-success">
+  <div id="rfeb2022Q83Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rfeb2022Q83Incorrect" class="riHide ri-alert-danger">
+  <div id="rfeb2022Q83Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -551,10 +551,10 @@ Which of the following statements are true?</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerfeb2022Q37()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rfeb2022Q37Correct" class="riHide ri-alert-success">
+  <div id="rfeb2022Q37Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rfeb2022Q37Incorrect" class="riHide ri-alert-danger">
+  <div id="rfeb2022Q37Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -593,10 +593,10 @@ Which of the following statements are true?</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswer30nov2020Q85()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="r30nov2020Q85Correct" class="riHide ri-alert-success">
+  <div id="r30nov2020Q85Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="r30nov2020Q85Incorrect" class="riHide ri-alert-danger">
+  <div id="r30nov2020Q85Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -635,10 +635,10 @@ Which of the following statements are true?</h5>
   </div>
   <hr />
   <button type='button' onclick='displayAnswer30nov2020Q84()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="r30nov2020Q84Correct" class="riHide ri-alert-success">
+  <div id="r30nov2020Q84Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="r30nov2020Q84Incorrect" class="riHide ri-alert-danger">
+  <div id="r30nov2020Q84Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -679,10 +679,10 @@ Let \(F_n\) be the cardinality of the set \(A_n\). Which of the following statem
   </div>
   <hr />
   <button type='button' onclick='displayAnswer30nov2020Q83()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="r30nov2020Q83Correct" class="riHide ri-alert-success">
+  <div id="r30nov2020Q83Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="r30nov2020Q83Incorrect" class="riHide ri-alert-danger">
+  <div id="r30nov2020Q83Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -721,10 +721,10 @@ Let \(F_n\) be the cardinality of the set \(A_n\). Which of the following statem
   </div>
   <hr />
   <button type='button' onclick='displayAnswer30nov2020Q37()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="r30nov2020Q37Correct" class="riHide ri-alert-success">
+  <div id="r30nov2020Q37Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="r30nov2020Q37Incorrect" class="riHide ri-alert-danger">
+  <div id="r30nov2020Q37Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -763,10 +763,10 @@ Let \(F_n\) be the cardinality of the set \(A_n\). Which of the following statem
   </div>
   <hr />
   <button type='button' onclick='displayAnswer26nov2020Q88()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="r26nov2020Q88Correct" class="riHide ri-alert-success">
+  <div id="r26nov2020Q88Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="r26nov2020Q88Incorrect" class="riHide ri-alert-danger">
+  <div id="r26nov2020Q88Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -805,10 +805,10 @@ Let \(F_n\) be the cardinality of the set \(A_n\). Which of the following statem
   </div>
   <hr />
   <button type='button' onclick='displayAnswer26nov2020Q18()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="r26nov2020Q18Correct" class="riHide ri-alert-success">
+  <div id="r26nov2020Q18Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="r26nov2020Q18Incorrect" class="riHide ri-alert-danger">
+  <div id="r26nov2020Q18Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -847,10 +847,10 @@ Let \(F_n\) be the cardinality of the set \(A_n\). Which of the following statem
   </div>
   <hr />
   <button type='button' onclick='displayAnswer26nov2020Q37()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="r26nov2020Q37Correct" class="riHide ri-alert-success">
+  <div id="r26nov2020Q37Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="r26nov2020Q37Incorrect" class="riHide ri-alert-danger">
+  <div id="r26nov2020Q37Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -889,10 +889,10 @@ Let \(F_n\) be the cardinality of the set \(A_n\). Which of the following statem
   </div>
   <hr />
   <button type='button' onclick='displayAnswer26nov2020Q39()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="r26nov2020Q39Correct" class="riHide ri-alert-success">
+  <div id="r26nov2020Q39Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="r26nov2020Q39Incorrect" class="riHide ri-alert-danger">
+  <div id="r26nov2020Q39Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -931,10 +931,10 @@ Let \(F_n\) be the cardinality of the set \(A_n\). Which of the following statem
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2019Q07()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2019Q07Correct" class="riHide ri-alert-success">
+  <div id="rdec2019Q07Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2019Q07Incorrect" class="riHide ri-alert-danger">
+  <div id="rdec2019Q07Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 <p>
@@ -977,10 +977,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2019Q37()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2019Q37Correct" class="riHide ri-alert-success">
+  <div id="rjune2019Q37Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2019Q37Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2019Q37Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1019,10 +1019,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2019Q83()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2019Q83Correct" class="riHide ri-alert-success">
+  <div id="rjune2019Q83Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2019Q83Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2019Q83Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1061,10 +1061,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2018Q39()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2018Q39Correct" class="riHide ri-alert-success">
+  <div id="rdec2018Q39Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2018Q39Incorrect" class="riHide ri-alert-danger">
+  <div id="rdec2018Q39Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1103,10 +1103,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2017Q37()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2017Q37Correct" class="riHide ri-alert-success">
+  <div id="rdec2017Q37Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2017Q37Incorrect" class="riHide ri-alert-danger">
+  <div id="rdec2017Q37Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1145,10 +1145,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2017Q03()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2017Q03Correct" class="riHide ri-alert-success">
+  <div id="rjune2017Q03Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2017Q03Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2017Q03Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1187,10 +1187,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2017Q37()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2017Q37Correct" class="riHide ri-alert-success">
+  <div id="rjune2017Q37Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2017Q37Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2017Q37Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1229,10 +1229,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2017Q38()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2017Q38Correct" class="riHide ri-alert-success">
+  <div id="rjune2017Q38Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2017Q38Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2017Q38Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1271,10 +1271,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2016Q37()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2016Q37Correct" class="riHide ri-alert-success">
+  <div id="rdec2016Q37Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2016Q37Incorrect" class="riHide ri-alert-danger">
+  <div id="rdec2016Q37Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1313,10 +1313,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjun2016Q37()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjun2016Q37Correct" class="riHide ri-alert-success">
+  <div id="rjun2016Q37Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjun2016Q37Incorrect" class="riHide ri-alert-danger">
+  <div id="rjun2016Q37Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1356,10 +1356,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2015Q80()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2015Q80Correct" class="riHide ri-alert-success">
+  <div id="rdec2015Q80Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2015Q80Incorrect" class="riHide ri-alert-danger">
+  <div id="rdec2015Q80Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1398,10 +1398,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjun2015Q84()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjun2015Q84Correct" class="riHide ri-alert-success">
+  <div id="rjun2015Q84Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjun2015Q84Incorrect" class="riHide ri-alert-danger">
+  <div id="rjun2015Q84Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1440,10 +1440,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjun2014Q33()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjun2014Q33Correct" class="riHide ri-alert-success">
+  <div id="rjun2014Q33Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjun2014Q33Incorrect" class="riHide ri-alert-danger">
+  <div id="rjun2014Q33Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1482,10 +1482,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjun2014Q90()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjun2014Q90Correct" class="riHide ri-alert-success">
+  <div id="rjun2014Q90Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjun2014Q90Incorrect" class="riHide ri-alert-danger">
+  <div id="rjun2014Q90Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1524,10 +1524,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2013Q39()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2013Q39Correct" class="riHide ri-alert-success">
+  <div id="rdec2013Q39Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2013Q39Incorrect" class="riHide ri-alert-danger">
+  <div id="rdec2013Q39Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1566,10 +1566,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2013Q08()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2013Q08Correct" class="riHide ri-alert-success">
+  <div id="rjune2013Q08Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2013Q08Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2013Q08Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1608,10 +1608,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2013Q95()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2013Q95Correct" class="riHide ri-alert-success">
+  <div id="rjune2013Q95Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2013Q95Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2013Q95Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1650,10 +1650,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2012Q37()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2012Q37Correct" class="riHide ri-alert-success">
+  <div id="rdec2012Q37Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2012Q37Incorrect" class="riHide ri-alert-danger">
+  <div id="rdec2012Q37Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1692,10 +1692,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerdec2012Q84()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rdec2012Q84Correct" class="riHide ri-alert-success">
+  <div id="rdec2012Q84Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rdec2012Q84Incorrect" class="riHide ri-alert-danger">
+  <div id="rdec2012Q84Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1734,10 +1734,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2012Q28()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2012Q28Correct" class="riHide ri-alert-success">
+  <div id="rjune2012Q28Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2012Q28Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2012Q28Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1776,10 +1776,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2012Q22()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2012Q22Correct" class="riHide ri-alert-success">
+  <div id="rjune2012Q22Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2012Q22Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2012Q22Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1819,10 +1819,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2011Q27()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2011Q27Correct" class="riHide ri-alert-success">
+  <div id="rjune2011Q27Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2011Q27Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2011Q27Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 
@@ -1861,10 +1861,10 @@ $\omega(n) = $ number of prime divisors of $n$ counted with multiplicity.<br>
   </div>
   <hr />
   <button type='button' onclick='displayAnswerjune2011Q28()' style='width: 100px; height: 40px; border-radius: 3px; background-color: lightblue; font-weight: 700;'>Submit</button>
-  <div id="rjune2011Q28Correct" class="riHide ri-alert-success">
+  <div id="rjune2011Q28Correct" class="riHide ri-success">
     Correct
   </div>
-  <div id="rjune2011Q28Incorrect" class="riHide ri-alert-danger">
+  <div id="rjune2011Q28Incorrect" class="riHide ri-danger">
     In-correct
   </div>
 

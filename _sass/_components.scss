@@ -186,6 +186,39 @@ ul.task-list input[type="checkbox"] {
     margin-bottom: 1rem;
     text-align: right;
   }
+
+  a h2.category {
+    color: var(--global-divider-color);
+  }
+}
+
+// Keep the current card, badge, and list look after Bootstrap compatibility is off.
+.list-group {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+.list-group-item {
+  border-bottom: 1px solid var(--global-divider-color);
+  padding: 0.5rem 0.75rem;
+  background: var(--global-card-bg-color);
+}
+
+.list-group-flush .list-group-item:last-child {
+  border-bottom-width: 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.125rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+  color: var(--global-text-color);
+  background: color-mix(in srgb, var(--global-theme-color) 20%, transparent);
+  border-radius: 9999px;
 }
 
 // Repositories
