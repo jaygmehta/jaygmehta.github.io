@@ -6,7 +6,7 @@ description: semester courses taken at the university (<strong>as per NEP2020<st
 nav: false #true
 nav_order: 5
 # display_categories: [NEP Semester IV, NEP Semester III, NEP Semester II, NEP Semester I]
-display_categories: [NEP Semester I]
+display_categories: [NEP Semester II, NEP Semester I]
 horizontal: false
 ---
 I use [Moodle](https://moodle.org/), a Learning Management System (LMS) or Course Management System (CMS), as a platform for my courses. If you are my current student in any of my courses, then to access the Moodle classroom of the course(s) <a href="https://class.jaygmehta.com">click here</a> to login.
